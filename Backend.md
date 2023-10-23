@@ -1,6 +1,12 @@
 # Technical Docs
 For our backend, we use [NestJS](https://docs.nestjs.com/). For our database, we decided for a PostgreSQL. To access the database from the NestJS code, we want to use an ORM: The one recommended from Nest is [Prisma](https://www.prisma.io/).
 
+### NestJS
+Add more here...
+##### Exception handling
+For most of the exception handling, the [exception filters of nestjs/prisma](https://nestjs-prisma.dev/docs/exception-filter/) will be used. It catches all exceptions from prisma and maps it to the correct http status code. This helps to keep the business logic code cleaner and helps not to write duplicate code.
+
+
 ### Prisma
 Prisma uses a schema to define the structure of the database. From this schema, the database tables can be created. Moreover, it offers the opportunity to use the [Prisma Client] to access and query the database in a typesafe way.
 
@@ -15,3 +21,8 @@ If you only want to consume the NestJS api and dont want to make changes to it, 
 
 ### Development mode
 If you want to develop and make changes to the api, its enough to only run the database container via `docker-compose up cashcompass-postgres`. The NestJS application can be started with `npm run start:dev` to start it in watch mode, so every time nest notices a change, it restarts.
+
+# Api documentation
+For documenting the backend, we use [Swagger](https://docs.nestjs.com/openapi/introduction), which is supported by NestJS. The CLI Plugin is enabled, which covers most of the needed things to document. It doesn't cover in which format the data is returned from the endpoints. For that, the [Prisma Class Generator](https://github.com/kimjbstar/prisma-class-generator) is used, which only purpose is to generate classes that document how the returned data will look. 
+
+To access the docs, start the project locally and go to [this](http://localhost:3000/api/) page. It can be used to identify which endpoints are available, in which format data will be sended and received and even to send the requests to create data or test the behaviour manually.
