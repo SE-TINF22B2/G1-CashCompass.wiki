@@ -19,13 +19,13 @@
 4. **Investment Integration:** In addition to everyday financial transactions, CashCompass enables users to track investments, including stocks and savings plans. The application leverages an [API](https://github.com/amansharma2910/RealStonks) to retrieve the approximate value of each investment.
 
 ## Technical Details
-CashCompass is a mobile application developed using the Flutter framework to provide a responsive and user-friendly experience. The application's backend is powered by Next.js, a robust and efficient web framework, with TypeScript integration for enhanced reliability and maintainability. CashCompass employs PostgreSQL as its database system, ensuring secure and efficient data management and storage.
+CashCompass is a mobile application developed using the Flutter framework to provide a responsive and user-friendly experience. The application's backend is powered by NestJS, a robust and efficient web framework, with TypeScript integration for enhanced reliability and maintainability. CashCompass employs PostgreSQL as its database system, ensuring secure and efficient data management and storage.
 
 - **User Interface(UI):** `Flutter` with `Dart`
 
-- **Backend Development:** `Next.js` with `TypeScript`
+- **Backend Development:** `NestJS` with `TypeScript`
 
-- **Database:** `PostgreSQL`
+- **Database:** `PostgreSQL` with `Prisma` as ORM
 
 ## Target Audience
 
