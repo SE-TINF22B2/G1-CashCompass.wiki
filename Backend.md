@@ -4,7 +4,7 @@ For our backend, we use [NestJS](https://docs.nestjs.com/). For our database, we
 ### NestJS
 Add more here...
 ##### Exception handling
-For most of the exception handling, the [exception filters of nestjs/prisma](https://nestjs-prisma.dev/docs/exception-filter/) will be used. It catches all exceptions from prisma and maps it to the correct http status code. This helps to keep the business logic code cleaner and helps not to write duplicate code.
+For most of the exception handling, the [exception filters of nestjs/prisma](https://nestjs-prisma.dev/docs/exception-filter/) will be used. It catches all exceptions from prisma and maps it to the correct http status code. This helps to keep the business logic code cleaner and helps not to write duplicate code. If there are exceptions that get thrown manually, the correct message and status code get send to the client.
 
 
 ### Prisma
