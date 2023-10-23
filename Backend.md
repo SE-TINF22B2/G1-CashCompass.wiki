@@ -1,4 +1,4 @@
-# Backend - NestJS
+# Technical Docs
 For our backend, we use [NestJS](https://docs.nestjs.com/). For our database, we decided for a PostgreSQL. To access the database from the NestJS code, we want to use an ORM: The one recommended from Nest is [Prisma](https://www.prisma.io/).
 
 ### Prisma
@@ -6,3 +6,12 @@ Prisma uses a schema to define the structure of the database. From this schema, 
 
 ### PostgreSQL
 For local development, we use a postgres instance in a docker container. For that, Docker and docker-compose is used to manage multiple containers, one for the database and one for the NestJS server itself.
+
+# Local development
+To start the server locally, there are two options. Make sure you have [Node.js](https://nodejs.org/en), [Docker](https://www.docker.com/) and [docker-compose](https://docs.docker.com/compose/) installed.
+
+### Production mode
+If you only want to consume the NestJS api and dont want to make changes to it, you can just spin up the two containers (NestJS api and postgresSQL instance) via `docker-compose up -d`
+
+### Development mode
+If you want to develop and make changes to the api, its enough to only run the database container via `docker-compose up cashcompass-postgres`. The NestJS application can be started with `npm run start:dev` to start it in watch mode, so every time nest notices a change, it restarts.
