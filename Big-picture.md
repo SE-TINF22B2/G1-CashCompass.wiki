@@ -6,7 +6,7 @@
 
 ## Key Features
 
-1. **Account Management:** CashCompass allows users to create and manage different types of financial accounts, such as:
+1. **Wallet Management:** CashCompass allows users to create and manage different types of financial accounts, so called *Wallets*, such as:
     * checking accounts
     * savings accounts
     * PayPal
