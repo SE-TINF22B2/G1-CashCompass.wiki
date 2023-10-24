@@ -22,6 +22,9 @@ If you only want to consume the NestJS api and dont want to make changes to it, 
 ### Development mode
 If you want to develop and make changes to the api, its enough to only run the database container via `docker-compose up cashcompass-postgres`. The NestJS application can be started with `npm run start:dev` to start it in watch mode, so every time nest notices a change, it restarts.
 
+#### Database changes
+In case the database schema has changed since your last start, its necessary to update your postgreSQL instance via `npx prisma db push`. This applies all migrations and makes sure your database is in sync with the schema. Every time you make a change to the schema while developing, a migration must be made. This can be done via `prisma migrate dev --name "moin meister"`.
+
 # Api documentation
 For documenting the backend, we use [Swagger](https://docs.nestjs.com/openapi/introduction), which is supported by NestJS. The CLI Plugin is enabled, which covers most of the needed things to document. It doesn't cover in which format the data is returned from the endpoints. For that, the [Prisma Class Generator](https://github.com/kimjbstar/prisma-class-generator) is used, which only purpose is to generate classes that document how the returned data will look. 
 
