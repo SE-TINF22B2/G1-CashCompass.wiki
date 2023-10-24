@@ -17,10 +17,10 @@ For local development, we use a postgres instance in a docker container. For tha
 To start the server locally, there are two options. Make sure you have [Node.js](https://nodejs.org/en), [Docker](https://www.docker.com/) and [docker-compose](https://docs.docker.com/compose/) installed.
 
 ### Production mode
-If you only want to consume the NestJS api and dont want to make changes to it, you can just spin up the two containers (NestJS api and postgresSQL instance) via `docker-compose up -d`
+If you only want to consume the NestJS api and dont want to make changes to it, you can just spin up the two containers (NestJS api and postgresSQL instance) via `npm run start:docker` to view the logs or via `npm run start:docker:bg` to run it in the background.
 
 ### Development mode
-If you want to develop and make changes to the api, its enough to only run the database container via `docker-compose up cashcompass-postgres`. The NestJS application can be started with `npm run start:dev` to start it in watch mode, so every time nest notices a change, it restarts.
+If you want to develop and make changes to the api, its enough to only run the database container via `npm run start:db`. The NestJS application can be started with `npm run start:dev` to start it in watch mode, so every time nest notices a change, it restarts.
 
 #### Database changes
 In case the database schema has changed since your last start, its necessary to update your postgreSQL instance via `npx prisma db push`. This applies all migrations and makes sure your database is in sync with the schema. Every time you make a change to the schema while developing, a migration must be made. This can be done via `prisma migrate dev --name "moin meister"`.
