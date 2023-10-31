@@ -1,6 +1,8 @@
 # Technical Docs
 For our backend, we use [NestJS](https://docs.nestjs.com/). For our database, we decided for a PostgreSQL. To access the database from the NestJS code, we want to use an ORM: The one recommended from Nest is [Prisma](https://www.prisma.io/).
 
+The latest deployed version can be found [here](https://cashcompass-backend.onrender.com/api).
+
 ### NestJS
 Add more here...
 ##### Exception handling
@@ -8,7 +10,7 @@ For most of the exception handling, the [exception filters of nestjs/prisma](htt
 
 
 ### Prisma
-Prisma uses a schema to define the structure of the database. From this schema, the database tables can be created. Moreover, it offers the opportunity to use the [Prisma Client] to access and query the database in a typesafe way.
+Prisma uses a schema to define the structure of the database. From this schema, the database tables can be created. Moreover, it offers the opportunity to use the [Prisma Client](https://nestjs-prisma.dev/) to access and query the database in a typesafe way.
 
 ### PostgreSQL
 For local development, we use a postgres instance in a docker container. For that, Docker and docker-compose is used to manage multiple containers, one for the database and one for the NestJS server itself.
@@ -28,4 +30,4 @@ In case the database schema has changed since your last start, its necessary to 
 # Api documentation
 For documenting the backend, we use [Swagger](https://docs.nestjs.com/openapi/introduction), which is supported by NestJS. The CLI Plugin is enabled, which covers most of the needed things to document. It doesn't cover in which format the data is returned from the endpoints. For that, the [Prisma Class Generator](https://github.com/kimjbstar/prisma-class-generator) is used, which only purpose is to generate classes that document how the returned data will look. 
 
-To access the docs, start the project locally and go to [this](http://localhost:3000/api/) page. It can be used to identify which endpoints are available, in which format data will be sended and received and even to send the requests to create data or test the behaviour manually.
+To access the docs, start the project locally and go to [this](http://localhost:3000/api/) page. It can be used to identify which endpoints are available, in which format data will be send and received and even to send the requests to create data or test the behaviour manually.
