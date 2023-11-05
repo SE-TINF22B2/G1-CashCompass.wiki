@@ -1,0 +1,1 @@
+Here, the screenshots of all the mockups will be visible. Each one will also have a short description of what this page does and which user stories it belongs to.
