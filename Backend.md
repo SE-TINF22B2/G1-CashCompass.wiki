@@ -1,4 +1,7 @@
 # Technical Docs
+
+The backend in the deployed version can be found [here](https://cashcompass-backend.onrender.com/api).
+
 For our backend, we use [NestJS](https://docs.nestjs.com/). For our database, we decided for a PostgreSQL. To access the database from the NestJS code, we want to use an ORM: The one recommended from Nest is [Prisma](https://www.prisma.io/).
 
 The latest deployed version can be found [here](https://cashcompass-backend.onrender.com/api).
