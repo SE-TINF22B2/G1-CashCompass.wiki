@@ -34,7 +34,8 @@ Accessed via the trailing icon of the wallet page's title bar on the top, you ca
 
 ![Image of Transfer page](imagesForMockUp/Transfer.png)
 
-***missing desc***
+Transfer detail page: This page shows the detail page of a transfer between two wallets. It shows the amount of money that has been transferred from one wallet to the other. You can also add a date, a title and a note. You can save the transfer using the diskette icon at the top right or you can delete a transfer using the "Delete" button.
+User stories: Add transfer between two wallets 
 # Wallets
 The wallets tab displays transactions from the perspective of each transaction belonging to a certain wallet. A wallet refers to a bank account or trading portfolio.
 ## Wallets page
@@ -52,11 +53,14 @@ User stories: edit and delete wallets, latest transactions, display wallets, cre
 ## Stock wallet detail page
 ![Image of Stock wallet detail page](imagesForMockUp/Trade%20Republic.png)
 
-***Missing desc***
+Stock wallet detail page: Shows all added holdings with the current amount in a list. The "Total" header shows the current balance of your stock wallet. You also have a chart which shows the development of your holdings. You can change the interval between ....
+You can add new holdings using the "NEW"-button. It will show a pop-up window where you can enter the ISIN, the date and the quantity of bought stocks.
+User stories: View stocks, Add stocks
 ## Stock detail page
 ![Image of stock detail page](imagesForMockUp/SAP%20SE.png)
 
-***Missing desc***
+Stock detail page: This is the detail page of a specific share. Here you get an overview of your position, e.g. when you bought in, what the current performance is, how many shares you own and what their values is. You can also see the performance in a chart and change the interval for the data in the chart. You can edit your share-related values using the pencil icon at the top right.
+User stories: View stocks
 ## New wallet page
 ![Image of New wallet page](imagesForMockUp/New%20Wallet.png)
 
@@ -71,7 +75,7 @@ Recurring transaction section presents all recurring transactions of the user, p
 
 User stories: Recurring transactions, edit profile, delete account
 ## Recurring transaction page
-![Image of Recurring transaction page](imagesForMockUp/MISSING)
+![Image of Recurring transaction page](imagesForMockUp/Recurring%20transaction%20detail.png)
 
 Recurring transactions page: Used to create recurring transactions.
 User stories: recurring transactions
