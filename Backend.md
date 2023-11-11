@@ -29,8 +29,3 @@ If you want to develop and make changes to the api, its enough to only run the d
 
 #### Database changes
 In case the database schema has changed since your last start, its necessary to update your postgreSQL instance via `npx prisma db push`. This applies all migrations and makes sure your database is in sync with the schema. Every time you make a change to the schema while developing, a migration must be made. This can be done via `prisma migrate dev --name "moin meister"`.
-
-# Api documentation
-For documenting the backend, we use [Swagger](https://docs.nestjs.com/openapi/introduction), which is supported by NestJS. The CLI Plugin is enabled, which covers most of the needed things to document. It doesn't cover in which format the data is returned from the endpoints. For that, the [Prisma Class Generator](https://github.com/kimjbstar/prisma-class-generator) is used, which only purpose is to generate classes that document how the returned data will look. 
-
-To access the docs, start the project locally and go to [this](http://localhost:3000/api/) page. It can be used to identify which endpoints are available, in which format data will be send and received and even to send the requests to create data or test the behaviour manually.
