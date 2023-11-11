@@ -2,6 +2,7 @@ Welcome to the CashCompass wiki!
 
 Check out the wiki with one of the following links:
 
+📖 About
 - 🖼️ [Big picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Big-picture)
 
 🕒 Requirements and project management
