@@ -14,4 +14,4 @@ The debit side of these accounts represents what the account "has" and if the de
 It represents the things that a company owes to other people or businesses and what money was spend on. The credit side of these accounts the worth of this account. If the debit part of a transaction is a passive account, the amount gets decreased and the other way around if the the accounts is on the credit side of a transaction.
 
 ## Example
-![expamle create via draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/0870120377d1ec1726172e0f23628d0e3fbbdc22/wiki/Bookings.drawio.svg)
+![expamle create via draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/a886777a179c4c7c9ca5f19c1ddec6811b9e7187/wiki/bookingsExample.drawio.svg)
