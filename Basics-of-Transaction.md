@@ -5,6 +5,7 @@ A transaction is build from the debit to credit princible. This means that ever 
 
 # Accounts 
 Accounts are T-Accounts. T-Accounts consists of a debit and a credit side. Debit on the left and credit on the right. The meaning of these sides depend on whether they are active or passive accounts.
+One can create account for everything that contains value for modelling somebodies financial situation.
 
 ## Active Accounts (Assets)
 Assets represent what a company owns or has in its possession.
@@ -20,5 +21,16 @@ There are three transactions happening:
 2. #3 represents that a loan gets taken and the money is transferred to the bank. (passive to active)
 2. #3 represents that machinery gets sold for 150€ (active to active)
 ![expamle create via draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/a886777a179c4c7c9ca5f19c1ddec6811b9e7187/wiki/bookingsExample.drawio.svg)
+
+# special accounts
+## how to sum up multiple accounts
+
+## GuV
+
+## earning and spending accounts
+
+# stock accounts
+
+
 
 
