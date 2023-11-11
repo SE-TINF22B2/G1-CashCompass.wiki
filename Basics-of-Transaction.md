@@ -4,10 +4,14 @@ This section describes the basic principles of Double-entry accounting.
 A transaction is build from the debit to credit princible. This means that ever transaction has a debit account and a credit account, as well as the amount of money.
 
 # Accounts 
+Accounts are T-Accounts. T-Accounts consists of a debit and a credit side. Debit on the left and credit on the right. The meaning of these sides depend on whether they are active or passive accounts.
+
 ## Active Accounts (Assets)
 Assets represent what a company owns or has in its possession.
-
+The debit side of these accounts represents what the account "has" and if the debit part of a transaction is a active accounts, the over all amount of this account gets increased. If a active account is on the credit side of a transaction, the amount of this account gets decreased.
 
 ## Passive Accounts (Liabilities and Equity)
-It represents the things that a company owes to other people or businesses and what money was spend on.
+It represents the things that a company owes to other people or businesses and what money was spend on. The credit side of these accounts the worth of this account. If the debit part of a transaction is a passive account, the amount gets decreased and the other way around if the the accounts is on the credit side of a transaction.
 
+## Example
+![expamle create via draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/0870120377d1ec1726172e0f23628d0e3fbbdc22/wiki/Bookings.drawio.svg)
