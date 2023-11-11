@@ -8,8 +8,7 @@
 - 💾 [Backend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend)
   - 🏠 [Local development](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend#local-development)
   - 📚 [Api documentation](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend#api-documentation)
+  - [How to document the code?](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend-Documentation)
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
-- 📚 Documentation
-  - [Backend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend-Documentation)
 
