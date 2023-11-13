@@ -1,7 +1,7 @@
 This section describes the basic principles of Double-entry accounting.
 
 ## Transactions
-A transaction is build from the debit to credit princible. This means that ever transaction has a debit account and a credit account, as well as the amount of money.
+Transactions are structured according to the classic accounting equation: "Debit (Soll) and Credit (Haben).". This means that ever transaction has a debit account and a credit account, as well as the amount of money.
 
 # Accounts 
 Accounts are T-Accounts. T-Accounts consists of a debit and a credit side. Debit on the left and credit on the right. The meaning of these sides depend on whether they are active or passive accounts.
