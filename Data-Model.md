@@ -15,12 +15,12 @@ Most of the time spendings are just categories. Categories are accounts with som
 
 ### Recurring transactions
 Recurring transactions are stored with a amount, start- and end-date, an interval and the active and passive account. With these information, it's possible to calculate every transaction which should have took place in the system, without actually need to check daily whether a transaction needs to be inserter.
-The interval is stored in the [https://de.wikipedia.org/wiki/Cron](cron-notation).
+The interval is stored in the [cron-notation](https://de.wikipedia.org/wiki/Cron).
 When the state of all transactions is calculated, all timestamps, where these transactions should have took place need to be calculated and inserted to the state.
 
 
 ### Bookings
-Bookings represent [https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction#transactions](transactions).
+Bookings represent [transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction#transactions).
 
 ### Friend Accounts
 Friend accounts represent either liabilities or claims against a specific friend and are classified as liability accounts. These accounts are associated with the "Friendship" entity, where additional information is stored. If the friend also uses the application, this table can be used to establish a connection between the account and the respective user for potential future activities, such as profile picture exchanges or other interactions.
