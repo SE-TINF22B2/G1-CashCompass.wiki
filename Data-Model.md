@@ -28,3 +28,6 @@ Friend accounts represent either liabilities or claims against a specific friend
 ## State of a Users accounts
 The overall state of all accounts derives from the aggregate of all transactions. Accounts may take on the attributes of "Friend Accounts" or "Categories," wherein additional information pertinent to these types is stored.
 The amount of money contained in a account is calculated from all transaction on the debit and credit side up to the current (or choosen) timestamp. The calculation is based on the closure of accounts in accounting.
+
+## Restrictions to overcome
+[] The is no way for storing sum up multiple accounts
