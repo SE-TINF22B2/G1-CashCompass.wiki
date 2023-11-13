@@ -8,7 +8,7 @@ In order to represent the use cases of our application effectively, we have chos
 
 
 ## ER-Diagramm
-![ER-Diagramm created with draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/2a74bab308509e92a401aa6db484cd0361dc8a7c/wiki/ER-Diagramm.svg)
+![ER-Diagramm created with draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/84ae0465fc0e2fc55d132931d97765e3574e1574/wiki/ER-Diagramm.svg)
 ### Account
 A account represents a active or passive account from one user. Each user has multiple accounts which should model his funds and spendings.
 Most of the time spendings are just categories. Categories are accounts with some more attributes.
