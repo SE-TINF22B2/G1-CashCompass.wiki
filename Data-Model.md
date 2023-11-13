@@ -2,7 +2,7 @@
 This is the description of the data model.
 How the Buchungssystem is working. All the soll an haben stuff.
 How the things are represented in the ERM.
-
+[help](https://www.example.com)
 # Generelles Prinzip
 In order to represent the use cases of our application effectively, we have chosen to employ an accounting system akin to double-entry bookkeeping. In this system, we maintain accounts, which serve as repositories for funds held in entities such as banks or for the expenditure of funds. Each account can be categorized as either an asset or a liability account. Asset accounts mirror assets, such as funds held in a bank, while liability accounts reflect obligations and expenses. Notably, categories, which represent expenditures, are categorized solely as liability accounts. The classification of whether an account is an asset or a liability account is stored within the "Account" entity. [[Arbitrary Link Text](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction)]((basics of transactions))
 
