@@ -4,13 +4,27 @@ How the Buchungssystem is working. All the soll an haben stuff.
 How the things are represented in the ERM.
 
 # Generelles Prinzip
-In order to represent the use cases of our application effectively, we have chosen to employ an accounting system akin to double-entry bookkeeping. In this system, we maintain accounts, which serve as repositories for funds held in entities such as banks or for the expenditure of funds. Each account can be categorized as either an asset or a liability account. Asset accounts mirror assets, such as funds held in a bank, while liability accounts reflect obligations and expenses. Notably, categories, which represent expenditures, are categorized solely as liability accounts. The classification of whether an account is an asset or a liability account is stored within the "Account" entity.
+In order to represent the use cases of our application effectively, we have chosen to employ an accounting system akin to double-entry bookkeeping. In this system, we maintain accounts, which serve as repositories for funds held in entities such as banks or for the expenditure of funds. Each account can be categorized as either an asset or a liability account. Asset accounts mirror assets, such as funds held in a bank, while liability accounts reflect obligations and expenses. Notably, categories, which represent expenditures, are categorized solely as liability accounts. The classification of whether an account is an asset or a liability account is stored within the "Account" entity. [[Arbitrary Link Text](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction)]((basics of transactions))
 
-## Transaktionen
-Transactions are structured according to the classic accounting equation: "Debit (Soll) and Credit (Haben)." Consequently, we only store the sum of the debit and credit sides for a given transaction, along with the timestamp. The overall state of all accounts derives from the aggregate of all transactions. Accounts may take on the attributes of "Friend Accounts" or "Categories," wherein additional information pertinent to these types is stored.
 
-## Wiederkehrende Transactions
-ecurring transactions are characterized by a start and end timestamp, a sum, an asset account, and a liability account, in addition to an interval. The interval is stored as a string in the Cron notation. When the status of all accounts is computed, these transactions must be inserted for each calculation until the designated end timestamp is reached. We opt to refrain from inserting these into the database at regular intervals, as this could lead to potential omissions if the server is offline or inactive, assuming a solution involving Cron jobs.
+## ER-Diagramm
+![ER-Diagramm created with draw.io](https://github.com/SE-TINF22B2/G1-CashCompass/blob/2a74bab308509e92a401aa6db484cd0361dc8a7c/wiki/ER-Diagramm.svg)
+### Account
+A account represents a active or passive account from one user. Each user has multiple accounts which should model his funds and spendings.
+Most of the time spendings are just categories. Categories are accounts with some more attributes.
 
-## Friend Accounts
+### Recurring transactions
+Recurring transactions are stored with a amount, start- and end-date, an interval and the active and passive account. With these information, it's possible to calculate every transaction which should have took place in the system, without actually need to check daily whether a transaction needs to be inserter.
+The interval is stored in the [https://de.wikipedia.org/wiki/Cron](cron-notation).
+When the state of all transactions is calculated, all timestamps, where these transactions should have took place need to be calculated and inserted to the state.
+
+
+### Bookings
+Bookings represent [https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction#transactions](transactions).
+
+### Friend Accounts
 Friend accounts represent either liabilities or claims against a specific friend and are classified as liability accounts. These accounts are associated with the "Friendship" entity, where additional information is stored. If the friend also uses the application, this table can be used to establish a connection between the account and the respective user for potential future activities, such as profile picture exchanges or other interactions.
+
+## State of a Users accounts
+The overall state of all accounts derives from the aggregate of all transactions. Accounts may take on the attributes of "Friend Accounts" or "Categories," wherein additional information pertinent to these types is stored.
+The amount of money contained in a account is calculated from all transaction on the debit and credit side up to the current (or choosen) timestamp.
