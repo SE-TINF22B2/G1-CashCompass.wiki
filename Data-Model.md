@@ -20,7 +20,7 @@ When the state of all transactions is calculated, all timestamps, where these tr
 
 
 ### Bookings
-Bookings represent [https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction#transactions](transactions).
+Bookings represent (https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Basics-of-Transaction#transactions)[transactions].
 
 ### Friend Accounts
 Friend accounts represent either liabilities or claims against a specific friend and are classified as liability accounts. These accounts are associated with the "Friendship" entity, where additional information is stored. If the friend also uses the application, this table can be used to establish a connection between the account and the respective user for potential future activities, such as profile picture exchanges or other interactions.
