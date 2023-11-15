@@ -1,5 +1,5 @@
 📖 About
-- 🖼️ [Big picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Big-picture)
+- 🖼️ [Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Big-picture)
 
 🕒 Requirements and project management
 - 📱 [Mockups](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Mockups)
@@ -11,4 +11,5 @@
   - 💿 [CI/CD](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/CI-CD-Backend) 
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
+- 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
 
