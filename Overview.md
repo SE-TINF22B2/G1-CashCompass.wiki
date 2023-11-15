@@ -1,4 +1,4 @@
-# Project Big Picture: CashCompass
+# Project Overview: CashCompass
 
 ## Overview
 
@@ -17,15 +17,6 @@
 3. **Expense Analysis:** CashCompass offers a powerful feature that provides users with a comprehensive overview of their spending habits. Users can gain insights into how and where their money is being spent. To represent this overview different kind of charts should be used.
 
 4. **Investment Integration:** In addition to everyday financial transactions, CashCompass enables users to track investments, including stocks and savings plans. The application leverages an [API](https://github.com/amansharma2910/RealStonks) to retrieve the approximate value of each investment.
-
-## Technical Details
-CashCompass is a mobile application developed using the Flutter framework to provide a responsive and user-friendly experience. The application's backend is powered by NestJS, a robust and efficient web framework, with TypeScript integration for enhanced reliability and maintainability. CashCompass employs PostgreSQL as its database system, ensuring secure and efficient data management and storage.
-
-- **User Interface(UI):** `Flutter` with `Dart`
-
-- **Backend Development:** `NestJS` with `TypeScript`
-
-- **Database:** `PostgreSQL` with `Prisma` as ORM
 
 ## Target Audience
 
