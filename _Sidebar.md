@@ -11,4 +11,5 @@
   - 💿 [CI/CD](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/CI-CD-Backend) 
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
+- 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
 
