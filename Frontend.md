@@ -19,7 +19,7 @@ We want to split work on the data-model and api connections. So we use the abtra
 
 ## Connection
 ### REST classes
-All REST-server calls should use the **rest_client** class. This class wrapps basic REST functions, where custom exceptions for example can be added. The class **secured_rest_client** is supposed to handle authentication and should extend called functions with given tokens etc. 
+All REST-server calls should use the **rest_client** class. This class wrapps basic REST functions, where for example custom exceptions can be added. The class **secured_rest_client** is supposed to handle authentication and should extend called functions with given tokens etc. 
 ### HTTP-Errors
 We can cover a lot of serverside errors etc. via HTTP-errorcodes. For catching these, we wrap all requests in an error-handler (**ErrorHandler** - we should rename this to HTTP-Errorhandler or sth.). This Errorhandler can be extended for specific calls and expects a responsecode and every code which is not this code should throw an error. These errors are defined in the class **APIExceptions**. Via factory constructors can more api exceptions be added.
 ### Connecting classes with DTOs
