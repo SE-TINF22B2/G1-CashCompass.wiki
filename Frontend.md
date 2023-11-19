@@ -26,5 +26,5 @@ We can cover a lot of server-side errors etc. via HTTP-error-codes. For catching
 Our goal is to abstract the data laying on the server from the classes in our application. This can be achieved by using DTOs. A DTO represents  the data laying on the server and is the class for interactions between the data-object and the database (for example adjusting the amount of a transaction). 
 In each DTO must be a function for converting the DTO into a data-object where everything is parsed and ready for usage. This functions is a **Future** which gives the option for async tasks or methods while creating the data-object. Perhaps this can help us. Because we want the DTO to be the only Gate for changing data on the server for one data-object, this is the place where the calls are supposed to happen and the DTO should contain a reference to the **Connector**. 
 When a new data-object is created, we want 
-*** data-objects
+### data-objects
 We will use two classes for ever element which can be stored on the server. A 'data-object' and a DTO. The **data-object** is used for implementing every kind of logic, while the DTO represents the data laying on the server and handles the server interaction. When we create a new object which should be stored on the server.
