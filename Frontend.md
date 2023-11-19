@@ -10,4 +10,18 @@ This is done by creating a plugin which handles following points:
 - write new data to the api
 - provide or act as the interface for all data related functions for the frontend.
 
-From the main package, we can include these functions and use them. This approach enables us to prepare mock data in the plugin and start developing both UI and the backend simultaneous. Another advantage is that we can only export interfaces and not directly interact with the backend logic in the UI which makes it easier for [FFs need to go]
+From the main package, we can include these functions and use them. This approach enables us to prepare mock data in the plugin and start developing both UI and the backend simultaneous. Another advantage is that we can only export interfaces and not directly interact with the backend logic in the UI which makes it easier for changing and extending functionalities inside the logic without caring about effects on the frontend.
+
+# Plugin
+The plugin is a second dart package named 'cashcompass_hook'. We orientate the file-structure on dart's expected structure (see [here](https://dart.dev/guides/libraries/create-packages)).
+## Connection to the server
+We want to split work on the data-model and api connections. So we use the abtract class **Connector** as an interface which can be used as the base for all server interactions. This interface needs to be implemented somewhere if we want to work with it. The first benefit is that we can create all data-driven logic without even having the data available. A second benefit is that we only need to mock this interface for testing purposes.
+
+## Connection
+### REST classes
+All REST-server calls should use the **rest_client** class. This class wrapps basic REST functions, where custom exceptions for example can be added. The class **secured_rest_client** is supposed to handle authentication and should extend called functions with given tokens etc. 
+### HTTP-Errors
+We can cover a lot of serverside errors etc. via HTTP-errorcodes. For catching these, we wrap all requests in an error-handler (**ErrorHandler** - we should rename this to HTTP-Errorhandler or sth.). This Errorhandler can be extended for specific calls and expects a responsecode and every code which is not this code should throw an error. These errors are defined in the class **APIExceptions**. Via factory constructors can more api exceptions be added.
+### Connecting classes with DTOs
+Our goal is to abstract the data laying on the server from the classes in our application. This can be achived by using DTOs. A DTO represents  the data laying on the server and is the class for interactions between the data-object and the database (for example adjusting the amount of a transaction). 
+In each DTO must be a function for converting the DTO into a data-object where everything is parsed and ready for usage. This functions is a **Future** which gives the option for async tasks or methods while creating the data-object. Perhaps this can help us. Because we want the DTO to be the only Gate for changing data on the server for one data-object, this is the place where the calls are supposed to happen and the DTO should contain a reference to the **Connector**.
