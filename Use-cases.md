@@ -3,7 +3,7 @@ This page will provide an overview of actions the user can do when using the Cas
 # Register
 ## Problem
 I want to create an account for the app.
-[link](#-logout)
+[link](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#login)
 
 ## Solution
 I have to open the app and press "Create your account!". There I can then enter my email as well as the password I want to set. For safety purposes I have to repeat my password. 
