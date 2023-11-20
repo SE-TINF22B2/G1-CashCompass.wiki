@@ -1,5 +1,22 @@
 This page will provide an overview of actions the user can do when using the CashCompass. 
 
+* [Register](#register)
+* [Login](#login)
+* [Logout](#logout)
+* [Overview all Wallets](#overview-all-wallets)
+* [Overview all Categories](#overview-all-categories)
+* [Create a new Wallet](#create-a-new-wallet)
+* [Create a new Category](#create-a-new-category)
+* [Overview all Transactions of a Wallet](#overview-all-transactions-of-a-wallet)
+* [Overview all Transactions of a Category](#overview-all-transactions-of-a-category)
+* [Overview all Transactions](#overview-all-transactions)
+* [View friends](#view-friends)
+* [Add a friend](#add-a-friend)
+* [View all Transactions with a friend](#view-all-transactions-with-a-friend)
+* [Add Transaction](#add-transaction)
+* [Overview recurring Transactions](#overview-recurring-transactions)
+* [Add recurring Transactions](#add-recurring-transactions)
+
 # Register
 ## Problem
 I want to create an account for the app.
