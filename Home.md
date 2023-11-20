@@ -1,5 +1,5 @@
 📖 About
-- 🖼️ [Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Big-picture)
+- 🖼️ [Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Overview)
 
 🕒 Requirements and project management
 - 📱 [User interface](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface)
