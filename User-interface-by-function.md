@@ -1,5 +1,13 @@
 On this page, we will provide an overview of planed features for the CashCompass. The MockUps are mainly to assist understanding the functionality and not to give a 100% precise resemblance of what the app will look like when finished. The prototyp can also be examined [directly in figma](https://www.figma.com/proto/Zw7P4RrE9fFs4sYjuUwNIx/CaCo?type=design&node-id=1-2&t=ZrTTEvcUT1Bt7iGY-1&scaling=scale-down&page-id=0%3A1&mode=design). However there are some bugs in the prototyp. ***The approach on this site follows the outline from our general [Project Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Overview).***
 
+### Table of contents
+
+0. [User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#0-user-management)
+1. [Wallet managemet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#1-wallet-management)
+2. [Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#2-transaction-tracking)
+3. [Expense Analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
+4. [Investemnt Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
+
 # 0. User management
 
 ## Login page
