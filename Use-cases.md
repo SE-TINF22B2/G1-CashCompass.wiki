@@ -1,9 +1,9 @@
 This page will provide an overview of actions the user can do when using the CashCompass. 
-**Gliederung mit Verweisen adden**
 
 # Register
 ## Problem
 I want to create an account for the app.
+[link](#-logout)
 
 ## Solution
 I have to open the app and press "Create your account!". There I can then enter my email as well as the password I want to set. For safety purposes I have to repeat my password. 
@@ -20,6 +20,21 @@ I have to open the app. Then I have to enter my credentials (email and password)
 After clicking on "LOGIN" I will be logged into my account.
 
 ![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
+
+# Logout
+## Problem
+I want to log out of my account.
+## Solution
+
+# Overview all Wallets
+## Problem
+
+## Solution
+
+# Overview all Categories
+## Problem
+
+## Solution
 
 # Create a new Wallet
 ## Problem
@@ -40,27 +55,46 @@ I want to create a new Category.
 After [logging in](#-Login) **create link** I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar. Afterwards I have to scroll down and then click on "NEW".
 ![Image of Categories overview page](imagesForMockUp/Categories.png)
 This opens a new page.
-## New category / category edit page
+![Image of New category / category edit page](imagesForMockUp/New%20Category.png)
 Now I can enter the title and select my favorite icon. In the end I just have to click "SAVE".
 
 
-# Login
+# Overview all Transactions of a Wallet
 ## Problem
 
 ## Solution
 
-# Login
+# Overview all Transactions of a Category
 ## Problem
 
 ## Solution
 
-# Login
+# Overview all Transactions
 ## Problem
 
 ## Solution
 
-# Login
+# View friends
 ## Problem
 
 ## Solution
 
+# Add a friend
+## Problem
+
+## Solution
+
+# View all Transactions with a friend
+## Problem
+
+## Solution
+
+# Overview recurring Transactions
+## Problem
+
+## Solution
+
+# Add recurring Transactions
+## Problem
+
+## Solution
