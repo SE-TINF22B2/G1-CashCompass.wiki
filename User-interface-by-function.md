@@ -6,7 +6,7 @@ On this page, we will provide an overview of planed features for the CashCompass
 1. [Wallet managemet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#1-wallet-management)
 2. [Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#2-transaction-tracking)
 3. [Expense Analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
-4. [Investemnt Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
+4. [Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
 
 # 0. User management
 
