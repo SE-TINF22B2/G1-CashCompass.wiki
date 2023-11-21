@@ -39,6 +39,7 @@ I want to log into my app with an already existing account.
 ### Solution
 I have to open the app. Then I have to enter my credentials (email and password).
 After clicking on "LOGIN" I will be logged into my account.
+
 ![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
 
 # Logout
@@ -46,6 +47,7 @@ After clicking on "LOGIN" I will be logged into my account.
 I want to log out of my account.
 ### Solution
 I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
+
 ![Image of Account page](imagesForMockUp/Account.png)
 
 # Overview all Wallets
@@ -53,6 +55,7 @@ I have to navigate to the account overview, by clicking on the first icon in the
 I want to see an overview of all Wallets.
 ### Solution
 After [logging in](#login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
+
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
 # Overview all Categories
@@ -60,6 +63,7 @@ After [logging in](#login) I have to navigate to the Wallet overview, by clickin
 I want to see an overview of all Categories.
 ### Solution
 After [logging in](#login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
+
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
 # Create a new Wallet
@@ -67,9 +71,14 @@ After [logging in](#login) I have to navigate to the Category overview, by click
 I want to create a new Wallet.
 ### Solution
 After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on "NEW".
+
+
 ![Image of Wallet detail page](imagesForMockUp/Wallets.png)
+
 This opens a new page.
+
 ![Image of New wallet page](imagesForMockUp/New%20Wallet.png)
+
 Now I can enter the title and the starting amount. Then I have to decide wether this wallet should contain stocks or just be normal, by ticking the "is stock wallet"-box. In the end I just have to click "SAVE". 
 
 # Create a new Category
@@ -77,16 +86,41 @@ Now I can enter the title and the starting amount. Then I have to decide wether 
 I want to create a new Category.
 ### Solution
 After getting to the [overview of all Categories](#overview-all-categories) I have to scroll down and then click on "NEW".
+
 ![Image of Categories overview page](imagesForMockUp/Categories.png)
+
 This opens a new page.
+
 ![Image of New category / category edit page](imagesForMockUp/New%20Category.png)
+
 Now I can enter the title and select my favorite icon. In the end I just have to click "SAVE".
+
+# Overview all Transactions
+### Problem
+I want to see all my Transactions.
+### Solution
+After [logging in](#login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
+
+![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
+
+# Add Transaction
+### Problem
+I want to add a Transaction.
+### Solution 
+Whenever I can see Transactions in a list([Category](#overview-all-transactions-of-a-category), [Wallet](#overview-all-transactions-of-a-wallet) or [General](#overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
+
+# Add recurring Transactions
+### Problem
+I want to add a recurring Transaction.
+### Solution
+After getting to the [recurring Transaction overview](#overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
 
 # Overview all Transactions of a Wallet
 ### Problem
 I want to see all Transactions of a selected Wallet.
 ### Solution
 After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on the Wallet I want to see closer.
+
 ![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
 # Overview all Transactions of a Category
@@ -94,20 +128,23 @@ After getting to the [overview of all Wallets](#overview-all-wallets) I have to 
 I want to see all Transactions of a selected Category.
 ### Solution
 After getting to the [overview of all Categories](#overview-all-categories) I have to click on the Category I want to see closer.
+
 ![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
-# Overview all Transactions
+# Overview recurring Transactions
 ### Problem
-I want to see all my Transactions.
+I want to see all my recurring Transactions.
 ### Solution
-After [logging in](#login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
-![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
+After [logging in](login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
+
+![Image of Account page](imagesForMockUp/Account.png)
 
 # View friends
 ### Problem
 I want to see a list of all my friends.
 ### Solution
 After [logging in](#login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
+
 ![Image of Friends overview page](imagesForMockUp/Friends.png)
 
 # Add a friend
@@ -121,23 +158,5 @@ After arriving in the [friends overview](#view-friends) I have to click on "NEW"
 I want to view all my Transactions with a selected friend.
 ### Solution
 After arriving in the [friends overview](#view-friends) I have to click on the friend. Afterwards I arrive at the list, which displays all my transactions with the friend.
+
 ![Image of Friend detail page](imagesForMockUp/Friend%20Detail.png)
-
-# Add Transaction
-### Problem
-I want to add a Transaction.
-### Solution 
-Whenever I can see Transactions in a list([Category](#overview-all-transactions-of-a-category), [Wallet](#overview-all-transactions-of-a-wallet) or [General](#overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
-
-# Overview recurring Transactions
-### Problem
-I want to see all my recurring Transactions.
-### Solution
-After [logging in](login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
-![Image of Account page](imagesForMockUp/Account.png)
-
-# Add recurring Transactions
-### Problem
-I want to add a recurring Transaction.
-### Solution
-After getting to the [recurring Transaction overview](#overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
