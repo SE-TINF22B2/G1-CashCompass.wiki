@@ -59,14 +59,15 @@ After [logging in](#login) I have to navigate to the Wallet overview, by clickin
 ### Problem
 I want to see an overview of all Categories.
 ### Solution
-After [logging in](#login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar. 
+After [logging in](#login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
+![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
 # Create a new Wallet
 ### Problem
 I want to create a new Wallet.
 ### Solution
 After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on "NEW".
-![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
+![Image of Wallet detail page](imagesForMockUp/Wallets.png)
 This opens a new page.
 ![Image of New wallet page](imagesForMockUp/New%20Wallet.png)
 Now I can enter the title and the starting amount. Then I have to decide wether this wallet should contain stocks or just be normal, by ticking the "is stock wallet"-box. In the end I just have to click "SAVE". 
@@ -86,24 +87,28 @@ Now I can enter the title and select my favorite icon. In the end I just have to
 I want to see all Transactions of a selected Wallet.
 ### Solution
 After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on the Wallet I want to see closer.
+![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
 # Overview all Transactions of a Category
 ### Problem
 I want to see all Transactions of a selected Category.
 ### Solution
 After getting to the [overview of all Categories](#overview-all-categories) I have to click on the Category I want to see closer.
+![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
 # Overview all Transactions
 ### Problem
 I want to see all my Transactions.
 ### Solution
 After [logging in](#login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
+![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
 
 # View friends
 ### Problem
 I want to see a list of all my friends.
 ### Solution
 After [logging in](#login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
+![Image of Friends overview page](imagesForMockUp/Friends.png)
 
 # Add a friend
 ### Problem
@@ -116,6 +121,7 @@ After arriving in the [friends overview](#view-friends) I have to click on "NEW"
 I want to view all my Transactions with a selected friend.
 ### Solution
 After arriving in the [friends overview](#view-friends) I have to click on the friend. Afterwards I arrive at the list, which displays all my transactions with the friend.
+![Image of Friend detail page](imagesForMockUp/Friend%20Detail.png)
 
 # Add Transaction
 ### Problem
@@ -128,6 +134,7 @@ Whenever I can see Transactions in a list([Category](#overview-all-transactions-
 I want to see all my recurring Transactions.
 ### Solution
 After [logging in](login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
+![Image of Account page](imagesForMockUp/Account.png)
 
 # Add recurring Transactions
 ### Problem
