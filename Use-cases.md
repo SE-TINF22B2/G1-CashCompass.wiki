@@ -46,12 +46,14 @@ After clicking on "LOGIN" I will be logged into my account.
 I want to log out of my account.
 ### Solution
 I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
+![Image of Account page](imagesForMockUp/Account.png)
 
 # Overview all Wallets
 ### Problem
 I want to see an overview of all Wallets.
 ### Solution
 After [logging in](#login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
+![Image of Wallets page](imagesForMockUp/Wallets.png)
 
 # Overview all Categories
 ### Problem
