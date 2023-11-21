@@ -21,8 +21,6 @@ This page will provide an overview of actions the user can do when using the Cas
 * [Overview all Transactions of a Wallet](#overview-all-transactions-of-a-wallet)
 * [Overview all Transactions of a Category](#overview-all-transactions-of-a-category)
 * [Overview recurring Transactions](#overview-recurring-transactions)
-##### Investement Integration
-##### Friends
 * [View friends](#view-friends)
 * [Add a friend](#add-a-friend)
 * [View all Transactions with a friend](#view-all-transactions-with-a-friend)
