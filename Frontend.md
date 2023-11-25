@@ -29,8 +29,14 @@ When a new data-object is created, we want
 ### Record
 We will use two classes for ever element which can be stored on the server. A 'record' and a DTO. The **record** is used for implementing every kind of logic, while the DTO represents the data laying on the server and handles the server interaction. When we create a new object which should be stored on the server.
 
+#### Class structure
+The class structure related to record can be generalised for every record from the database.
+A record-type (for example: account or the user) need a record class which has one DTO and a factory. The factory is used for creating the object from a DTO. These factories should use asynchronous functions for covering the case where more information need to be read from the server. A DTO gets a reference to the connector and a connector create the record via the factories.
 #### Creating a record locally
 ![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/d23c5d0370626e7b9c57ecd7f3453755e317d16f/wiki/createRecord.drawio.png)
+This disgramm displays the procedure where any record is read 
 #### Modifying record
+
 #### Reading record from database
+![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/d23c5d0370626e7b9c57ecd7f3453755e317d16f/wiki/readRecordFromDb.png)
 
