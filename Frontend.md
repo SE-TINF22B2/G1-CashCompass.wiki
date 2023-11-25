@@ -23,8 +23,14 @@ All REST-server calls should use the **rest_client** class. This class wrapps ba
 ### HTTP-Errors
 We can cover a lot of server-side errors etc. via HTTP-error-codes. For catching these, we wrap all requests in an error-handler (**ErrorHandler** - we should rename this to HTTP-error-handler or sth.). This **Errorhandler** can be extended for specific calls and expects a response-code and every code which is not this code should throw an error. These errors are defined in the class **APIExceptions**. More api-exceptions can be added via factory constructors.
 ### Connecting classes with DTOs
-Our goal is to abstract the data laying on the server from the classes in our application. This can be achieved by using DTOs. A DTO represents  the data laying on the server and is the class for interactions between the data-object and the database (for example adjusting the amount of a transaction). 
-In each DTO must be a function for converting the DTO into a data-object where everything is parsed and ready for usage. This functions is a **Future** which gives the option for async tasks or methods while creating the data-object. Perhaps this can help us. Because we want the DTO to be the only Gate for changing data on the server for one data-object, this is the place where the calls are supposed to happen and the DTO should contain a reference to the **Connector**. 
+Our goal is to abstract the data laying on the server from the classes in our application. This can be achieved by using DTOs. A DTO represents  the data laying on the server and is the class for interactions between the record and the database (for example adjusting the amount of a transaction). 
+In each DTO must be a function for converting the DTO into a record where everything is parsed and ready for usage. This functions is a **Future** which gives the option for async tasks or methods while creating the record. Perhaps this can help us. Because we want the DTO to be the only Gate for changing data on the server for one record, this is the place where the calls are supposed to happen and the DTO should contain a reference to the **Connector**. 
 When a new data-object is created, we want 
-### data-objects
-We will use two classes for ever element which can be stored on the server. A 'data-object' and a DTO. The **data-object** is used for implementing every kind of logic, while the DTO represents the data laying on the server and handles the server interaction. When we create a new object which should be stored on the server.
+### Record
+We will use two classes for ever element which can be stored on the server. A 'record' and a DTO. The **record** is used for implementing every kind of logic, while the DTO represents the data laying on the server and handles the server interaction. When we create a new object which should be stored on the server.
+
+#### Creating a record locally
+![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/d23c5d0370626e7b9c57ecd7f3453755e317d16f/wiki/createRecord.drawio.png)
+#### Modifying record
+#### Reading record from database
+
