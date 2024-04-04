@@ -21,11 +21,13 @@ This page will provide an overview of actions the user can do when using the Cas
 * [Overview all Transactions of a Wallet](#overview-all-transactions-of-a-wallet)
 * [Overview all Transactions of a Category](#overview-all-transactions-of-a-category)
 * [Overview recurring Transactions](#overview-recurring-transactions)
+##### Friend management
 * [View friends](#view-friends)
 * [Add a friend](#add-a-friend)
 * [View all Transactions with a friend](#view-all-transactions-with-a-friend)
 
-# Register
+# User management
+## Register
 ### Problem
 I want to create an account for the app.
 ### Solution
@@ -33,7 +35,7 @@ I have to open the app and press "Create your account!". There I can then enter 
 After clicking on "SIGN UP" my account will be created.
 ![Two variants of Login field](imagesForMockUp/LoginField.png) 
 
-# Login
+## Login
 ### Problem
 I want to log into my app with an already existing account.
 ### Solution
@@ -42,7 +44,7 @@ After clicking on "LOGIN" I will be logged into my account.
 
 ![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
 
-# Logout
+## Logout
 ### Problem
 I want to log out of my account.
 ### Solution
@@ -50,7 +52,8 @@ I have to navigate to the account overview, by clicking on the first icon in the
 
 ![Image of Account page](imagesForMockUp/Account.png)
 
-# Overview all Wallets
+# Wallet management
+## Overview all Wallets
 ### Problem
 I want to see an overview of all Wallets.
 ### Solution
@@ -58,7 +61,7 @@ After [logging in](#login) I have to navigate to the Wallet overview, by clickin
 
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
-# Overview all Categories
+## Overview all Categories
 ### Problem
 I want to see an overview of all Categories.
 ### Solution
@@ -66,7 +69,7 @@ After [logging in](#login) I have to navigate to the Category overview, by click
 
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
-# Create a new Wallet
+## Create a new Wallet
 ### Problem
 I want to create a new Wallet.
 ### Solution
@@ -81,7 +84,7 @@ This opens a new page.
 
 Now I can enter the title and the starting amount. Then I have to decide wether this wallet should contain stocks or just be normal, by ticking the "is stock wallet"-box. In the end I just have to click "SAVE". 
 
-# Create a new Category
+## Create a new Category
 ### Problem
 I want to create a new Category.
 ### Solution
@@ -95,7 +98,8 @@ This opens a new page.
 
 Now I can enter the title and select my favorite icon. In the end I just have to click "SAVE".
 
-# Overview all Transactions
+# Transaction tracking
+## Overview all Transactions
 ### Problem
 I want to see all my Transactions.
 ### Solution
@@ -103,19 +107,20 @@ After [logging in](#login) I will already be on the overview page for my latest 
 
 ![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
 
-# Add Transaction
+## Add Transaction
 ### Problem
 I want to add a Transaction.
 ### Solution 
 Whenever I can see Transactions in a list([Category](#overview-all-transactions-of-a-category), [Wallet](#overview-all-transactions-of-a-wallet) or [General](#overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
 
-# Add recurring Transactions
+## Add recurring Transactions
 ### Problem
 I want to add a recurring Transaction.
 ### Solution
 After getting to the [recurring Transaction overview](#overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
 
-# Overview all Transactions of a Wallet
+# Expense analysis
+## Overview all Transactions of a Wallet
 ### Problem
 I want to see all Transactions of a selected Wallet.
 ### Solution
@@ -123,7 +128,7 @@ After getting to the [overview of all Wallets](#overview-all-wallets) I have to 
 
 ![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
-# Overview all Transactions of a Category
+## Overview all Transactions of a Category
 ### Problem
 I want to see all Transactions of a selected Category.
 ### Solution
@@ -131,7 +136,7 @@ After getting to the [overview of all Categories](#overview-all-categories) I ha
 
 ![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
-# Overview recurring Transactions
+## Overview recurring Transactions
 ### Problem
 I want to see all my recurring Transactions.
 ### Solution
@@ -139,7 +144,8 @@ After [logging in](login) I have to navigate to the account overview, by clickin
 
 ![Image of Account page](imagesForMockUp/Account.png)
 
-# View friends
+# Friend management
+## View friends
 ### Problem
 I want to see a list of all my friends.
 ### Solution
@@ -147,13 +153,13 @@ After [logging in](#login) I have to navigate to the friend overview, by clickin
 
 ![Image of Friends overview page](imagesForMockUp/Friends.png)
 
-# Add a friend
+## Add a friend
 ### Problem
 I want to add a new friend.
 ### Solution
 After arriving in the [friends overview](#view-friends) I have to click on "NEW". There I have to enter their name. 
 
-# View all Transactions with a friend
+## View all Transactions with a friend
 ### Problem
 I want to view all my Transactions with a selected friend.
 ### Solution
