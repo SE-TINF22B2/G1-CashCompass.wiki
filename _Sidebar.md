@@ -14,6 +14,6 @@
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
 
- Guidelines
+📐 Guidelines
 - ⏰ [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
--  [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
+- 🏷️ [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
