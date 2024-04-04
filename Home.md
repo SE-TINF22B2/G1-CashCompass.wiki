@@ -2,7 +2,7 @@
 - 🖼️ [Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Overview)
 
 🕒 Requirements and project management
-- 📱 [User interface](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface)
+- 📱 [User interface](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function)
 - 👩‍🎨 [Use cases](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases)
 
 👩‍💻 Technical documentation
@@ -14,6 +14,6 @@
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
 
-Guidelines
-- [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
-- [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
+📐 Guidelines
+- ⏰ [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
+- 🏷️ [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
