@@ -15,5 +15,5 @@
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
 
 Guidelines
-- 🫙 [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
-- 🖨️ [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
+- [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
+- [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
