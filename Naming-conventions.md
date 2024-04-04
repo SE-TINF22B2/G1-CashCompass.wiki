@@ -10,7 +10,7 @@ When creating branches, we follow the following pattern:
   - feature: for implementing new features
   - fix: for bugfixes
   - hotfix: for urgent fixes such as security vulnerabilities and more important bugs that severely affect the usability of our application
-  - refactor: for changes that only improve the source code and have little or no impact on the functionality of Kioku
+  - refactor: for changes that only improve the source code and have little or no impact on the functionality of the Cash Compass
   - test: for everything concerning testing
   - deployment: for all deployment topics
   - docs: for updating the docs
