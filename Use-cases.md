@@ -216,6 +216,7 @@ After arriving in the [friends overview](https://github.com/SE-TINF22B2/G1-CashC
 I want to view all stocks owned by me.
 ### Solution
 Open the [Overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) and choose your stockwallet. 
+
 ![Image of Stock wallet detail page](imagesForMockUp/Trade%20Republic.png)
 ### User Stories:
 [View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
@@ -225,6 +226,7 @@ Open the [Overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass
 I want to view a specific share with all its corresponding details.
 ### Solution
 Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview) and choose the stock. 
+
 ![Image of stock detail page](imagesForMockUp/SAP%20SE.png)
 ### User Stories:
 [View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
