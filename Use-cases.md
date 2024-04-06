@@ -34,8 +34,8 @@ The MockUps are mainly to assist understanding the functionality and not to give
 
 [6. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-investment-integration)
 * [6.1 Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview)
-* [6.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-details)
-* [6.3 Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-add-stocks)
+* [6.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-stock-details)
+* [6.3 Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#63-add-stocks)
 
 # 1. User management
 ## 1.1 Register
