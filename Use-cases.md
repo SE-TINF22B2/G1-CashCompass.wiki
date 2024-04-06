@@ -26,6 +26,9 @@ The MockUps are mainly to assist understanding the functionality and not to give
 * [4.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet)
 * [4.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category)
 * [4.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-overview-recurring-transactions)
+* [4.4 Edit and delete wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#44-edit-and-delete-wallets)
+* [4.5 Edit and delete categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#45-edit-and-delete-categories)
+* [4.6 Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#46-edit-and-delete-transactions)
 
 [5. Friend management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5-friend-management)
 * [5.1 View friends](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#51-view-friends)
@@ -80,7 +83,7 @@ After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#
 
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
-## 2.2 Overview all Categories
+## 2.2 Overview all categories
 ### Problem
 I want to see an overview of all Categories.
 ### Solution
@@ -90,11 +93,11 @@ After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#
 
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
-## 2.3 Create a new Wallet
+## 2.3 Create a new wallet
 ### Problem
-I want to create a new Wallet.
+I want to create a new wallet.
 ### Solution
-After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on "NEW".
+After getting to the [overview of all wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on "NEW".
 
 
 ![Image of Wallet detail page](imagesForMockUp/Wallets.png)
@@ -119,7 +122,7 @@ This opens a new page.
 
 ![Image of New category / category edit page](imagesForMockUp/New%20Category.png)
 
-Now I can enter the title and select my favorite icon. In the end I just have to click "SAVE".
+Now I can enter the title and select my favourite icon. In the end I just have to click "SAVE".
 ### User Stories:
 [Create categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/29)
 
@@ -180,6 +183,33 @@ After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#
 [Recurring transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/46)
 
 ![Image of Account page](imagesForMockUp/Account.png)
+
+## 4.4 Edit and delete wallets
+### Problem
+I want to edit and delete wallets.
+### Solution
+After getting to the [overview of all transactions of a wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the wallet by clicking on the bin in the top right.
+
+### User Stories:
+[Edit and delete wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/28)
+
+## 4.5 Edit and delete categories
+### Problem
+I want to edit and delete categories.
+### Solution
+After getting to the [overview of all transactions of a category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the category by clicking on the bin in the top right.
+
+### User Stories:
+[Edit and delete categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/30)
+
+## 4.6 Edit and delete transactions
+### Problem
+I want to edit and delete transactions.
+### Solution
+Whenever I press on a transaction more information will be displayed. I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the category by clicking on the bin in the top right.
+
+### User Stories:
+[Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/44)
 
 # 5. Friend management
 ## 5.1 View friends
