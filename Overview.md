@@ -20,7 +20,7 @@ Cash Compass allows users to keep track of their expenses and incomes with **Tra
 Within the transaction tracking, Cash Compass provides a **Friends** function for shared expenses. This allows the user to mark an expense as shared and add friends who owe the user money. The idea behind this is that there are expenses that are only incurred by one person, but are later split between several people.
 > For example, one person buys 5 cinema tickets for 50 euros. Then you subtract 50 euros from the wallet, but the real expense for the person is only 10 euros, as he gets the remaining 40 back from his friends 
 
-### 3. Expense Analysis
+### 3. Transaction Analysis
 Cash Compass offers users with a comprehensive overview of their income and spending. Users can gain insight into how and where their money is being spent and what sources of income they have. Different types of charts should be used to present this overview.
 
 ### 4. Investment Integration
