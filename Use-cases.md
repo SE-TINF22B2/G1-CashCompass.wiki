@@ -30,6 +30,8 @@ This page will provide an overview of actions the user can do when using the Cas
 * [5.2 Add a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5.2-add-a-friend)
 * [5.3 View all Transactions with a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5.3-view-all-transactions-with-a-friend)
 
+[6. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-investment-integration)
+
 # 1. User management
 ## 1.1 Register
 ### Problem
@@ -170,3 +172,9 @@ I want to view all my Transactions with a selected friend.
 After arriving in the [friends overview](#view-friends) I have to click on the friend. Afterwards I arrive at the list, which displays all my transactions with the friend.
 
 ![Image of Friend detail page](imagesForMockUp/Friend%20Detail.png)
+
+# 6. Investment Integration
+## 6.1 Stock overview
+### Problem
+I want to view all stocks owned by me.
+### Solution
