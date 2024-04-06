@@ -2,34 +2,33 @@ This page will provide an overview of actions the user can do when using the Cas
 
 ***The approach on this site follows the outline from our general [Project Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Overview).***
 
-### Table of contents
-0. [User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#0-user-management)
-1. [Wallet managemet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#1-wallet-management)
-2. [Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#2-transaction-tracking)
-3. [Expense Analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
-4. [Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function#3-expense-analysis)
-##### User management
-[User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-user-management)
-* [Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.1-register)
-* [Login](#login)
-* [Logout](#logout)
-##### Wallet management
-* [Overview all Wallets](#overview-all-wallets)
-* [Overview all Categories](#overview-all-categories)
-* [Create a new Wallet](#create-a-new-wallet)
-* [Create a new Category](#create-a-new-category)
-##### Transaction tracking
-* [Overview all Transactions](#overview-all-transactions)
-* [Add Transaction](#add-transaction)
-* [Add recurring Transactions](#add-recurring-transactions)
-##### Expense analysis
-* [Overview all Transactions of a Wallet](#overview-all-transactions-of-a-wallet)
-* [Overview all Transactions of a Category](#overview-all-transactions-of-a-category)
-* [Overview recurring Transactions](#overview-recurring-transactions)
-##### Friend management
-* [View friends](#view-friends)
-* [Add a friend](#add-a-friend)
-* [View all Transactions with a friend](#view-all-transactions-with-a-friend)
+# Table of contents
+
+[1. User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-user-management)
+* [1.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.1-register)
+* [1.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.2-login)
+* [1.3 Logout](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.3-logout)
+
+[2. Wallet management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2-wallet-management)
+* [2.1 Overview all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2.1-overview-all-wallets)
+* [2.2 Overview all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2.2-overview-all-categories)
+* [2.3 Create a new Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2.3-create-a-new-wallet)
+* [2.4 Create a new Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2.4-create-a-new-category)
+
+[3. Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-transaction-tracking)
+* [3.1 Overview all Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3.1-overview-all-transactions)
+* [3.2 Add Transaction](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3.2-add-transaction)
+* [3.3 Add recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3.3-add-recurring-transactions)
+
+[4. Expense analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4-expense-analysis)
+* [4.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4.1-overview-all-transactions-of-a-wallet)
+* [4.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4.2-overview-all-transactions-of-a-category)
+* [4.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4.3-overview-recurring-transactions)
+
+[5. Friend management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5-friend-management)
+* [5.1 View friends](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5.1-view-friends)
+* [5.2 Add a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5.2-add-a-friend)
+* [5.3 View all Transactions with a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5.3-view-all-transactions-with-a-friend)
 
 # 1. User management
 ## 1.1 Register
