@@ -5,8 +5,8 @@ This page will provide an overview of actions the user can do when using the Cas
 # Table of contents
 
 [1. User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-user-management)
-* [1.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.1-register)
-* [1.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.2-login)
+* [1.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-1-register)
+* [1.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login)
 * [1.3 Logout](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1.3-logout)
 
 [2. Wallet management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2-wallet-management)
