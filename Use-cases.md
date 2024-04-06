@@ -1,5 +1,7 @@
 This page will provide an overview of actions the user can do when using the CashCompass. 
 
+The MockUps are mainly to assist understanding the functionality and not to give a 100% precise resemblance of what the app will look like when finished. The prototyp can also be examined [directly in figma](https://www.figma.com/proto/Zw7P4RrE9fFs4sYjuUwNIx/CaCo?type=design&node-id=1-2&t=ZrTTEvcUT1Bt7iGY-1&scaling=scale-down&page-id=0%3A1&mode=design). However there are some bugs in the prototyp.
+
 ***The approach on this site follows the outline from our general [Project Overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Overview).***
 
 # Table of contents
@@ -31,6 +33,8 @@ This page will provide an overview of actions the user can do when using the Cas
 * [5.3 View all Transactions with a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#53-view-all-transactions-with-a-friend)
 
 [6. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-investment-integration)
+* [6.1 Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview)
+* [6.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-details)
 
 # 1. User management
 ## 1.1 Register
@@ -40,6 +44,8 @@ I want to create an account for the app.
 I have to open the app and press "Create your account!". There I can then enter my email as well as the password I want to set. For safety purposes I have to repeat my password. 
 After clicking on "SIGN UP" my account will be created.
 ![Two variants of Login field](imagesForMockUp/LoginField.png) 
+### User Stories:
+[User registration](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/20)
 
 ## 1.2 Login
 ### Problem
@@ -47,7 +53,8 @@ I want to log into my app with an already existing account.
 ### Solution
 I have to open the app. Then I have to enter my credentials (email and password).
 After clicking on "LOGIN" I will be logged into my account.
-
+### User Stories:
+[User Login](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/21)
 ![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
 
 ## 1.3 Logout
@@ -55,7 +62,8 @@ After clicking on "LOGIN" I will be logged into my account.
 I want to log out of my account.
 ### Solution
 I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
-
+### User Stories:
+[Edit profile](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/25)
 ![Image of Account page](imagesForMockUp/Account.png)
 
 # 2. Wallet management
@@ -63,23 +71,25 @@ I have to navigate to the account overview, by clicking on the first icon in the
 ### Problem
 I want to see an overview of all Wallets.
 ### Solution
-After [logging in](#login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
-
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
+### User Stories:
+[Display wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/27)
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
 ## 2.2 Overview all Categories
 ### Problem
 I want to see an overview of all Categories.
 ### Solution
-After [logging in](#login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
-
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
+### User Stories:
+[Display categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/31)
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
 ## 2.3 Create a new Wallet
 ### Problem
 I want to create a new Wallet.
 ### Solution
-After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on "NEW".
+After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on "NEW".
 
 
 ![Image of Wallet detail page](imagesForMockUp/Wallets.png)
@@ -89,12 +99,13 @@ This opens a new page.
 ![Image of New wallet page](imagesForMockUp/New%20Wallet.png)
 
 Now I can enter the title and the starting amount. Then I have to decide wether this wallet should contain stocks or just be normal, by ticking the "is stock wallet"-box. In the end I just have to click "SAVE". 
+### User Stories:
 
 ## 2.4 Create a new Category
 ### Problem
 I want to create a new Category.
 ### Solution
-After getting to the [overview of all Categories](#overview-all-categories) I have to scroll down and then click on "NEW".
+After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories) I have to scroll down and then click on "NEW".
 
 ![Image of Categories overview page](imagesForMockUp/Categories.png)
 
@@ -103,13 +114,15 @@ This opens a new page.
 ![Image of New category / category edit page](imagesForMockUp/New%20Category.png)
 
 Now I can enter the title and select my favorite icon. In the end I just have to click "SAVE".
+### User Stories:
 
 # 3. Transaction tracking
 ## 3.1 Overview all Transactions
 ### Problem
 I want to see all my Transactions.
 ### Solution
-After [logging in](#login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
+### User Stories:
 
 ![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
 
@@ -117,20 +130,23 @@ After [logging in](#login) I will already be on the overview page for my latest 
 ### Problem
 I want to add a Transaction.
 ### Solution 
-Whenever I can see Transactions in a list([Category](#overview-all-transactions-of-a-category), [Wallet](#overview-all-transactions-of-a-wallet) or [General](#overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
+Whenever I can see Transactions in a list([Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category), [Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet) or [General](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
+### User Stories:
 
 ## 3.3 Add recurring Transactions
 ### Problem
 I want to add a recurring Transaction.
 ### Solution
-After getting to the [recurring Transaction overview](#overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
+After getting to the [recurring Transaction overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
+### User Stories:
 
 # 4. Expense analysis
 ## 4.1 Overview all Transactions of a Wallet
 ### Problem
 I want to see all Transactions of a selected Wallet.
 ### Solution
-After getting to the [overview of all Wallets](#overview-all-wallets) I have to click on the Wallet I want to see closer.
+After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on the Wallet I want to see closer.
+### User Stories:
 
 ![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
@@ -138,7 +154,8 @@ After getting to the [overview of all Wallets](#overview-all-wallets) I have to 
 ### Problem
 I want to see all Transactions of a selected Category.
 ### Solution
-After getting to the [overview of all Categories](#overview-all-categories) I have to click on the Category I want to see closer.
+After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories) I have to click on the Category I want to see closer.
+### User Stories:
 
 ![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
@@ -146,7 +163,8 @@ After getting to the [overview of all Categories](#overview-all-categories) I ha
 ### Problem
 I want to see all my recurring Transactions.
 ### Solution
-After [logging in](login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
+### User Stories:
 
 ![Image of Account page](imagesForMockUp/Account.png)
 
@@ -155,7 +173,8 @@ After [logging in](login) I have to navigate to the account overview, by clickin
 ### Problem
 I want to see a list of all my friends.
 ### Solution
-After [logging in](#login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
+### User Stories:
 
 ![Image of Friends overview page](imagesForMockUp/Friends.png)
 
@@ -163,13 +182,15 @@ After [logging in](#login) I have to navigate to the friend overview, by clickin
 ### Problem
 I want to add a new friend.
 ### Solution
-After arriving in the [friends overview](#view-friends) I have to click on "NEW". There I have to enter their name. 
+After arriving in the [friends overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#51-view-friends) I have to click on "NEW". There I have to enter their name. 
+### User Stories:
 
 ## 5.3 View all Transactions with a friend
 ### Problem
 I want to view all my Transactions with a selected friend.
 ### Solution
-After arriving in the [friends overview](#view-friends) I have to click on the friend. Afterwards I arrive at the list, which displays all my transactions with the friend.
+After arriving in the [friends overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#51-view-friends) I have to click on the friend. Afterwards I arrive at the list, which displays all my transactions with the friend.
+### User Stories:
 
 ![Image of Friend detail page](imagesForMockUp/Friend%20Detail.png)
 
@@ -178,3 +199,15 @@ After arriving in the [friends overview](#view-friends) I have to click on the f
 ### Problem
 I want to view all stocks owned by me.
 ### Solution
+Open the [Overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) and choose your stockwallet. 
+![Image of Stock wallet detail page](imagesForMockUp/Trade%20Republic.png)
+### User Stories:
+
+
+## 6.2 Stock details
+### Problem
+I want to view a specific share with all its corresponding details.
+### Solution
+Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview) and choose the stock. 
+![Image of stock detail page](imagesForMockUp/SAP%20SE.png)
+### User Stories:
