@@ -189,6 +189,7 @@ I want to see a list of all my friends.
 After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
 ### User Stories:
 [Manage Friends](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/32)
+
 ![Image of Friends overview page](imagesForMockUp/Friends.png)
 
 ## 5.2 Add a friend
