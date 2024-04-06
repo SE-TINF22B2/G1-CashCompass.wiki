@@ -65,6 +65,7 @@ I want to log out of my account.
 I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
 ### User Stories:
 [Edit profile](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/25)
+
 ![Image of Account page](imagesForMockUp/Account.png)
 
 # 2. Wallet management
@@ -75,6 +76,7 @@ I want to see an overview of all Wallets.
 After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
 ### User Stories:
 [Display wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/27)
+
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
 ## 2.2 Overview all Categories
@@ -84,6 +86,7 @@ I want to see an overview of all Categories.
 After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
 ### User Stories:
 [Display categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/31)
+
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
 ## 2.3 Create a new Wallet
@@ -154,6 +157,7 @@ I want to see all Transactions of a selected Wallet.
 After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on the Wallet I want to see closer.
 ### User Stories:
 [Display wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/27)
+
 ![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
 ## 4.2 Overview all Transactions of a Category
@@ -163,6 +167,7 @@ I want to see all Transactions of a selected Category.
 After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories) I have to click on the Category I want to see closer.
 ### User Stories:
 [Display categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/31)
+
 ![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
 ## 4.3 Overview recurring Transactions
@@ -172,6 +177,7 @@ I want to see all my recurring Transactions.
 After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
 ### User Stories:
 [Recurring transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/46)
+
 ![Image of Account page](imagesForMockUp/Account.png)
 
 # 5. Friend management
