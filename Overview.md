@@ -1,27 +1,34 @@
 # Project Overview: CashCompass
-
-## Overview
-
-**CashCompass** is a _financial application_ designed to empower users to manage their finances comprehensively while safeguarding their data privacy. The application is tailored for individuals seeking a user-friendly platform to oversee their expenditures, income, fixed costs, and various financial accounts.
+The Cash Compass is a financial mobile application designed to allow users to comprehensively manage all of their finances while protecting their privacy. The application is aimed at individuals looking for a user-friendly platform to track their expenses, income, fixed costs, and various financial accounts.
 
 ## Key Features
+### 1. Wallet Management
+Cash Compass allows users to create and manage different types of financial accounts, called *Wallets*, to track the amount of money in each Wallet and to choose between the different Wallets as a payment method for a transaction.
+Examples of Wallets can be: 
+* Checking account
+* Fixed deposit account
+* Savings account
+* PayPal
+* Cash Reserves 
 
-1. **Wallet Management:** CashCompass allows users to create and manage different types of financial accounts, so called *Wallets*, such as:
-    * checking accounts
-    * savings accounts
-    * PayPal
-    * cash reserves 
+In addition, the user can transfer money from one wallet to another using the transfer feature. In this way, the amount of money in the wallets can be changed without having to create a real transaction. 
+> An example is when someone wants to withdraw cash from their bank account. This will increase the amount of cash in your wallet and decrease the amount in your current account. However, this withdrawal does not represent a real income or expense. 
 
-2. **Transaction Tracking:** Users can easily record their financial transactions, categorizing them as either expenses or income. Each transaction can be associated with a specific category and the relevant account.
+### 2. Transaction Tracking 
+Cash Compass allows users to keep track of their expenses and incomes with **Transactions**. These allow users to associate each transaction with a specific category and the relevant wallet used to pay for the transaction. 
 
-3. **Expense Analysis:** CashCompass offers a powerful feature that provides users with a comprehensive overview of their spending habits. Users can gain insights into how and where their money is being spent. To represent this overview different kind of charts should be used.
+Within the transaction tracking, Cash Compass provides a **Friends** function for shared expenses. This allows the user to mark an expense as shared and add friends who owe the user money. The idea behind this is that there are expenses that are only incurred by one person, but are later split between several people.
+> For example, one person buys 5 cinema tickets for 50 euros. Then you subtract 50 euros from the wallet, but the real expense for the person is only 10 euros, as he gets the remaining 40 back from his friends 
 
-4. **Investment Integration:** In addition to everyday financial transactions, CashCompass enables users to track investments, including stocks and savings plans. The application leverages an [API](https://github.com/amansharma2910/RealStonks) to retrieve the approximate value of each investment.
+### 3. Expense Analysis
+Cash Compass offers users with a comprehensive overview of their income and spending. Users can gain insight into how and where their money is being spent and what sources of income they have. Different types of charts should be used to present this overview.
+
+### 4. Investment Integration
+In addition to everyday financial transactions, Cash Compass enables users to track investments, including shares and savings plans. The application leverages an [API](https://github.com/amansharma2910/RealStonks) to retrieve the value of each investment and display a approximate value of the portfolio.
+
+
+***
+
 
 ## Target Audience
-
-CashCompass caters to anyone looking for a secure, all-in-one financial management solution. Whether you want to track your daily expenses, monitor investments, or gain insights into your financial health, CashCompass is designed with your needs in mind.
-
-CashCompass prioritizes data privacy, assuring users that their financial information will never be shared or sold. With its intuitive interface, this application aims to make managing your financial life as effortless as possible, providing a clear and holistic view of your financial compass.
-
-Embark on a journey towards financial clarity with CashCompass, the application that puts you in control of your financial destiny.
+The target audience is anyone who is looking for a secure, all-in-one financial management solution. Therefore, the application should be accessible to as many people as possible, regardless of the platform used. Cash Compass prioritises privacy and assures users that their financial information will never be shared or sold.
