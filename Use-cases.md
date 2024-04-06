@@ -56,6 +56,7 @@ I have to open the app. Then I have to enter my credentials (email and password)
 After clicking on "LOGIN" I will be logged into my account.
 ### User Stories:
 [User Login](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/21)
+
 ![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
 
 ## 1.3 Logout
