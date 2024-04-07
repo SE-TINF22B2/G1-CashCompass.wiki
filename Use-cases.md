@@ -17,7 +17,7 @@ The MockUps are mainly to assist understanding the functionality and not to give
 * [2.2 Add Transaction](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-add-transaction)
 * [2.3 Add recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#23-add-recurring-transactions)
 
-[3. Expense analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-expense-analysis)
+[3. Transaction analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-transaction-analysis)
 * [3.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions-of-a-wallet)
 * [3.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-overview-all-transactions-of-a-category)
 * [3.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#33-overview-recurring-transactions)
@@ -122,7 +122,7 @@ After getting to the [recurring Transaction overview](https://github.com/SE-TINF
 ### User Stories:
 [Recurring transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/46)
 
-# 3. Expense analysis
+# 3. Transaction analysis
 ## 3.1 Overview all Transactions of a Wallet
 ### Problem
 I want to see all Transactions of a selected Wallet.
