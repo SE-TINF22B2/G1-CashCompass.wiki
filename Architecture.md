@@ -9,7 +9,11 @@ Starting with a top level view of the application, the different bigger parts ca
 ## Detailed top level
 In this diagram, a more detailed description of the big three components can be found.
 
-The server handles the request with a dedicated component. Authentication and authorization is done in a component, so for each request the request handler can check whether the request is allowed. After that check, the request handler can get all data from the logic component, that consumes the database and the SIP
+The server handles the request with a dedicated component. Authentication and authorization is done in a component, so for each request the request handler can check whether the request is allowed. After that check, the request handler can get all data from the logic component, that consumes the database and the SIP.
+
+NIKI: FAIL erwähnen, dass fast die komplette logik der gesamtem app (front und backend) hier stattfindet
+
+The UI component is the smallest one in relation to components as all the logic of the client can be found in the FAIL. The controller gets all data from the FAIL and handles asynchronous events. The GUI gets its data from the controller and takes care of showing it. 
 
 ![1_Top_Level](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/3077340c-c929-4cde-bd5e-986c608ab025)
 
@@ -17,8 +21,12 @@ The server handles the request with a dedicated component. Authentication and au
 ## Server 
 WIP
 
-## FAIL (Finance Accounting Logic)
+## FAIL (Finance Accounting Information Logic)
+NIKI
+
 ![2_FAiL](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/2595f84a-23d1-42ca-9017-ead513c57d99)
 
 ## UI
+The UI itself also has a controller, even though all data management is done in the FAIL. The controller consists of two components: The data accesses the fail and is started by the startup component, that initiates everything when the app is opened. The router components takes the data from the controller and corresponding page. Each page is also an own component, the are build with existing UI components from some form of library.
+
 ![2_GUI](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/452b5f69-7233-4576-98d7-8fd687b201b7)
