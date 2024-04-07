@@ -23,7 +23,10 @@ When creating branches, we follow the following pattern:
 
 When committing changes, please write your messages according to the following convention:
 
-`This commit will <Your commit message>`
+This commit will `<Your commit message>`.
+
+E.g. `Add naming conventions`
+
 
 Write the first letter of your message in upper case and the rest in lower case.
 
