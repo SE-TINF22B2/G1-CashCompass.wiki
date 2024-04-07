@@ -6,98 +6,67 @@ The MockUps are mainly to assist understanding the functionality and not to give
 
 # Table of contents
 
-[1. User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-user-management)
-* [1.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-register)
-* [1.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login)
-* [1.3 Logout](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#13-logout)
+[1. Wallet management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-wallet-management)
+* [1.1 Overview all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-overview-all-wallets)
+* [1.2 Overview all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-overview-all-categories)
+* [1.3 Create a new Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#13-create-a-new-wallet)
+* [1.4 Create a new Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#14-create-a-new-category)
 
-[2. Wallet management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2-wallet-management)
-* [2.1 Overview all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets)
-* [2.2 Overview all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories)
-* [2.3 Create a new Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#23-create-a-new-wallet)
-* [2.4 Create a new Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#24-create-a-new-category)
+[2. Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2-transaction-tracking)
+* [2.1 Overview all Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-transactions)
+* [2.2 Add Transaction](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-add-transaction)
+* [2.3 Add recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#23-add-recurring-transactions)
 
-[3. Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-transaction-tracking)
-* [3.1 Overview all Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions)
-* [3.2 Add Transaction](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-add-transaction)
-* [3.3 Add recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#33-add-recurring-transactions)
+[3. Expense analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-expense-analysis)
+* [3.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions-of-a-wallet)
+* [3.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-overview-all-transactions-of-a-category)
+* [3.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#33-overview-recurring-transactions)
+* [3.4 Edit and delete wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#34-edit-and-delete-wallets)
+* [3.5 Edit and delete categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#35-edit-and-delete-categories)
+* [3.6 Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#36-edit-and-delete-transactions)
 
-[4. Expense analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4-expense-analysis)
-* [4.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet)
-* [4.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category)
-* [4.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-overview-recurring-transactions)
-* [4.4 Edit and delete wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#44-edit-and-delete-wallets)
-* [4.5 Edit and delete categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#45-edit-and-delete-categories)
-* [4.6 Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#46-edit-and-delete-transactions)
+[4. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4-investment-integration)
+* [4.1 Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-stock-overview)
+* [4.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-stock-details)
+* [4.3 Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-add-stocks)
 
 [5. Friend management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5-friend-management)
 * [5.1 View friends](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#51-view-friends)
 * [5.2 Add a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#52-add-a-friend)
 * [5.3 View all Transactions with a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#53-view-all-transactions-with-a-friend)
 
-[6. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-investment-integration)
-* [6.1 Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview)
-* [6.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-stock-details)
-* [6.3 Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#63-add-stocks)
+[6. User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-user-management)
+* [6.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-register)
+* [6.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login)
+* [6.3 Logout](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#63-logout)
 
-# 1. User management
-## 1.1 Register
-### Problem
-I want to create an account for the app.
-### Solution
-I have to open the app and press "Create your account!". There I can then enter my email as well as the password I want to set. For safety purposes I have to repeat my password. 
-After clicking on "SIGN UP" my account will be created.
-![Two variants of Login field](imagesForMockUp/LoginField.png) 
-### User Stories:
-[User registration](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/20)
 
-## 1.2 Login
-### Problem
-I want to log into my app with an already existing account.
-### Solution
-I have to open the app. Then I have to enter my credentials (email and password).
-After clicking on "LOGIN" I will be logged into my account.
-### User Stories:
-[User Login](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/21)
-
-![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
-
-## 1.3 Logout
-### Problem
-I want to log out of my account.
-### Solution
-I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
-### User Stories:
-[Edit profile](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/25)
-
-![Image of Account page](imagesForMockUp/Account.png)
-
-# 2. Wallet management
-## 2.1 Overview all Wallets
+# 1. Wallet management
+## 1.1 Overview all Wallets
 ### Problem
 I want to see an overview of all Wallets.
 ### Solution
-After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login) I have to navigate to the Wallet overview, by clicking the second icon in the navigation bar. 
 ### User Stories:
 [Display wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/27)
 
 ![Image of Wallets page](imagesForMockUp/Wallets.png)
 
-## 2.2 Overview all categories
+## 1.2 Overview all categories
 ### Problem
 I want to see an overview of all Categories.
 ### Solution
-After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login) I have to navigate to the Category overview, by clicking the fourth icon in the navigation bar.
 ### User Stories:
 [Display categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/31)
 
 ![Image of Categories overview page](imagesForMockUp/Categories.png) 
 
-## 2.3 Create a new wallet
+## 1.3 Create a new wallet
 ### Problem
 I want to create a new wallet.
 ### Solution
-After getting to the [overview of all wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on "NEW".
+After getting to the [overview of all wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-overview-all-wallets) I have to click on "NEW".
 
 
 ![Image of Wallet detail page](imagesForMockUp/Wallets.png)
@@ -110,11 +79,11 @@ Now I can enter the title and the starting amount. Then I have to decide wether 
 ### User Stories:
 [Create wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/26)
 
-## 2.4 Create a new Category
+## 1.4 Create a new Category
 ### Problem
 I want to create a new Category.
 ### Solution
-After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories) I have to scroll down and then click on "NEW".
+After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-overview-all-categories) I have to scroll down and then click on "NEW".
 
 ![Image of Categories overview page](imagesForMockUp/Categories.png)
 
@@ -126,83 +95,83 @@ Now I can enter the title and select my favourite icon. In the end I just have t
 ### User Stories:
 [Create categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/29)
 
-# 3. Transaction tracking
-## 3.1 Overview all Transactions
+# 2. Transaction tracking
+## 2.1 Overview all Transactions
 ### Problem
 I want to see all my Transactions.
 ### Solution
-After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login) I will already be on the overview page for my latest Transactions. I can also get here, by clicking on the third icon of the navigation bar. All my Transactions are displayed here.
 ### User Stories:
 [Overview of latest transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/45)
 
 ![Image of Latest transaction page](imagesForMockUp/LatestTransactions.png)
 
-## 3.2 Add Transaction
+## 2.2 Add Transaction
 ### Problem
 I want to add a Transaction.
 ### Solution 
-Whenever I can see Transactions in a list([Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category), [Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet) or [General](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
+Whenever I can see Transactions in a list([Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-overview-all-transactions-of-a-category), [Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions-of-a-wallet) or [General](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions)), I can click on "NEW". On the newly opened page I can enter all the important data. In the end I have to click on "SAVE".
 ### User Stories:
 [Create transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/42)
 
-## 3.3 Add recurring Transactions
+## 2.3 Add recurring Transactions
 ### Problem
 I want to add a recurring Transaction.
 ### Solution
-After getting to the [recurring Transaction overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
+After getting to the [recurring Transaction overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#33-overview-recurring-transactions) I have to click on "NEW". A new page will open, where I then have to add all the important information.
 ### User Stories:
 [Recurring transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/46)
 
-# 4. Expense analysis
-## 4.1 Overview all Transactions of a Wallet
+# 3. Expense analysis
+## 3.1 Overview all Transactions of a Wallet
 ### Problem
 I want to see all Transactions of a selected Wallet.
 ### Solution
-After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) I have to click on the Wallet I want to see closer.
+After getting to the [overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-overview-all-wallets) I have to click on the Wallet I want to see closer.
 ### User Stories:
 [Display wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/27)
 
 ![Image of Wallet detail page](imagesForMockUp/Wallet%20Detail.png)
 
-## 4.2 Overview all Transactions of a Category
+## 3.2 Overview all Transactions of a Category
 ### Problem
 I want to see all Transactions of a selected Category.
 ### Solution
-After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-overview-all-categories) I have to click on the Category I want to see closer.
+After getting to the [overview of all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-overview-all-categories) I have to click on the Category I want to see closer.
 ### User Stories:
 [Display categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/31)
 
 ![Image of Category detail page](imagesForMockUp/Category%20Detail.png)
 
-## 4.3 Overview recurring Transactions
+## 3.3 Overview recurring Transactions
 ### Problem
 I want to see all my recurring Transactions.
 ### Solution
-After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login) I have to navigate to the account overview, by clicking on the first icon in the navigation bar.
 ### User Stories:
 [Recurring transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/46)
 
 ![Image of Account page](imagesForMockUp/Account.png)
 
-## 4.4 Edit and delete wallets
+## 3.4 Edit and delete wallets
 ### Problem
 I want to edit and delete wallets.
 ### Solution
-After getting to the [overview of all transactions of a wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-overview-all-transactions-of-a-wallet) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the wallet by clicking on the bin in the top right.
+After getting to the [overview of all transactions of a wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions-of-a-wallet) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the wallet by clicking on the bin in the top right.
 
 ### User Stories:
 [Edit and delete wallets](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/28)
 
-## 4.5 Edit and delete categories
+## 3.5 Edit and delete categories
 ### Problem
 I want to edit and delete categories.
 ### Solution
-After getting to the [overview of all transactions of a category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-overview-all-transactions-of-a-category) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the category by clicking on the bin in the top right.
+After getting to the [overview of all transactions of a category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-overview-all-transactions-of-a-category) I simply have to press the pencil in the top right corner. Then I can edit all the information or even decide to delete the category by clicking on the bin in the top right.
 
 ### User Stories:
 [Edit and delete categories](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/30)
 
-## 4.6 Edit and delete transactions
+## 3.6 Edit and delete transactions
 ### Problem
 I want to edit and delete transactions.
 ### Solution
@@ -211,12 +180,41 @@ Whenever I press on a transaction more information will be displayed. I simply h
 ### User Stories:
 [Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/44)
 
+# 4. Investment Integration
+## 4.1 Stock overview
+### Problem
+I want to view all stocks owned by me.
+### Solution
+Open the [Overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-overview-all-wallets) and choose your stockwallet. 
+
+![Image of Stock wallet detail page](imagesForMockUp/Trade%20Republic.png)
+### User Stories:
+[View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
+
+## 4.2 Stock details
+### Problem
+I want to view a specific share with all its corresponding details.
+### Solution
+Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-stock-overview) and choose the stock. 
+
+![Image of stock detail page](imagesForMockUp/SAP%20SE.png)
+### User Stories:
+[View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
+
+## 4.3 Add stocks
+### Problem
+I want to add a new stock to my stock wallet.
+### Solution
+Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-stock-overview) and press "new". Then fill out all the information. 
+### User Stories:
+[Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/33)
+
 # 5. Friend management
 ## 5.1 View friends
 ### Problem
 I want to see a list of all my friends.
 ### Solution
-After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
+After [logging in](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login) I have to navigate to the friend overview, by clicking the fifth icon in the navigation bar. 
 ### User Stories:
 [Manage Friends](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/32)
 
@@ -240,31 +238,35 @@ After arriving in the [friends overview](https://github.com/SE-TINF22B2/G1-CashC
 
 ![Image of Friend detail page](imagesForMockUp/Friend%20Detail.png)
 
-# 6. Investment Integration
-## 6.1 Stock overview
+
+# 6. User management
+## 6.1 Register
 ### Problem
-I want to view all stocks owned by me.
+I want to create an account for the app.
 ### Solution
-Open the [Overview of all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-wallets) and choose your stockwallet. 
-
-![Image of Stock wallet detail page](imagesForMockUp/Trade%20Republic.png)
+I have to open the app and press "Create your account!". There I can then enter my email as well as the password I want to set. For safety purposes I have to repeat my password. 
+After clicking on "SIGN UP" my account will be created.
+![Two variants of Login field](imagesForMockUp/LoginField.png) 
 ### User Stories:
-[View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
+[User registration](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/20)
 
-## 6.2 Stock details
+## 6.2 Login
 ### Problem
-I want to view a specific share with all its corresponding details.
+I want to log into my app with an already existing account.
 ### Solution
-Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview) and choose the stock. 
-
-![Image of stock detail page](imagesForMockUp/SAP%20SE.png)
+I have to open the app. Then I have to enter my credentials (email and password).
+After clicking on "LOGIN" I will be logged into my account.
 ### User Stories:
-[View stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/34)
+[User Login](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/21)
 
-## 6.3 Add stocks
+![Image of SignUp-Page](imagesForMockUp/SignupPage.png)
+
+## 6.3 Logout
 ### Problem
-I want to add a new stock to my stock wallet.
+I want to log out of my account.
 ### Solution
-Open the [Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-stock-overview) and press "new". Then fill out all the information. 
+I have to navigate to the account overview, by clicking on the first icon in the navigation bar. Then I have to click on "LOGOUT".
 ### User Stories:
-[Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/33)
+[Edit profile](https://github.com/SE-TINF22B2/G1-CashCompass/discussions/25)
+
+![Image of Account page](imagesForMockUp/Account.png)
