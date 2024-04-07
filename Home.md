@@ -2,7 +2,6 @@
 - 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/big-picture)
 
 🕒 Requirements and project management
-- 📱 [User interface](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/User-interface-by-function)
 - 👩‍🎨 [Use cases](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases)
 
 👩‍💻 Technical documentation
