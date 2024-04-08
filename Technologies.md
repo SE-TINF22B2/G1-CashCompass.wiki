@@ -1,10 +1,34 @@
 # WIP - has to be completed
 
-## Technical Details
-CashCompass is a mobile application developed using the Flutter framework to provide a responsive and user-friendly experience. The application's backend is powered by NestJS, a robust and efficient web framework, with TypeScript integration for enhanced reliability and maintainability. CashCompass employs PostgreSQL as its database system, ensuring secure and efficient data management and storage.
+Our project, Cash Compass, consists of two main parts: the server and the mobile clients. The following section describes the technologies we have chosen for the development of the server and client side.
 
-- **User Interface(UI):** `Flutter` with `Dart`
+# Choice of technology: Client
 
-- **Backend Development:** `NestJS` with `TypeScript`
+As shown in our architectures, we decided to handle most of the logic of the application on the client side. There are several technologies and frameworks available for developing mobile applications, each with its own strengths and considerations. The question now is how to develop the client?
 
-- **Database:** `PostgreSQL` with `Prisma` as ORM
+## Native or Cross-Plattform App Development 
+
+There are two main ways to develop a mobile application. The first option is to develop the application natively for Android and iOS using the associated programming languages Kotlin and Swift. 
+The advantage is that this is the intended development way by the companies which created the operating system. The applications also have high performance, a native look and feel, and the developer has access to the latest native features of the operating system. 
+The disadvantage is that if we want the app to run on both Android and iOS, we have to develop two different codebases which takes extra time, especially in small teams.
+
+The other option is cross-platform languages, where the application has the same codebase for Android and iOS. This means that the developers can write code once and run it on different platforms (Android, iOS, Web). This saves a lot of time and makes the development process easier. 
+
+Since Cash Compass should be available to everyone who wants to manage their finances with a single application, we should support both platforms. Due to the limited time and resources (only 5 developers for the whole project) we will use the cross-platform method.
+
+## Which Cross-Plattform Language should we use?
+
+The most popular cross-platform languages are Flutter and React Native. Flutter was developed by Google and React Native was developed by Meta. Both frameworks are very similar in terms of performance and community support. Both support many custom libraries. React Native with the Node package manager and Flutter with the PUB package manager. In terms of features and developer experience, there is not much difference between the two. The biggest differences are in the language used and the way the UI is rendered.
+
+Flutter uses its own programming language, Dart, which is specifically designed and optimised to compile on multiple platforms. It is an object-oriented programming language and similar to Java in terms of syntax and concepts. Flutter renders its UI using a custom rendering engine called Skia. Because the engine renders UI components independently of the native widgets of the underlying platform, it provides a consistent look and feel across different operating systems.
+
+In contrast, React Native uses JavaScript, with react being a required UI library, almost like an extension of the JS language. React Native runs two separate JS threads: one is the main thread that runs the application on whatever native platform it is running on, and the other is a thread that runs the business logic of the application. When React Native renders a component, it is a truly native component on that platform.
+
+
+## Decision: Flutter
+
+In the end, we decided to use Flutter as the framework to build the mobile application because we liked Flutter's custom rendering method, which allows us to build a complete custom UI in addition to the native components. We also chose Dart over JavaScript because it was specifically designed to build a mobile application and it is object-oriented, which allows us to follow the concept learnt in the previous lectures Programmieren 1/2 and the current lecture OO Best Practices. All in all, the decision was based more on a personal preference of the group than on technical reasons, as both technologies would fit our requirements.
+
+***
+
+# Choice of technology: Server
