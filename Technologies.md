@@ -32,3 +32,19 @@ In the end, we decided to use Flutter as the framework to build the mobile appli
 ***
 
 # Choice of technology: Server
+The decision to select some kind of Node.Js server was quickly made as all of us have experiences in this kind of development and it is by far the most popular one. But because of the popularity, there are tons of different frameworks and technologies that can be used. We finally decided to select CAP, a framework by SAP. Before that, we wanted to use Nest.JS. Functionality and advantages from both can be found below, next to why we decided to switch.
+
+## Considered Technologies
+### CAP
+The SAP Cloud Application Programming Model (CAP) is a framework of languages, libraries, and tools for building enterprise-grade services and applications. It guides developers along a 'golden path' of proven best practices and a great wealth of out-of-the-box solutions to recurring tasks.
+
+CAP provides a unified development approach, enabling developers to design, build, deploy, and manage applications using a single, cohesive framework. This simplifies the development lifecycle and promotes consistency and standardization across projects, regardless of the underlying technologies or databases.
+
+At the center of CAP lies a model-driven development approach, allowing developers to define data models, business logic, and service definitions using a declarative syntax. This abstraction layer enables rapid prototyping, simplifies complex data structures, and fosters collaboration between developers and domain experts.
+
+CAP accelerates developer productivity through features such as auto-generated APIs, data validation, error handling, and support for asynchronous programming. With built-in support for versioning, testing, and continuous integration/continuous deployment (CI/CD), CAP empowers developers to focus on building innovative solutions rather than dealing with mundane tasks.
+
+
+### Nest.Js
+
+### Decision
