@@ -14,3 +14,5 @@ For more information on the architecture of our server, have a look in the [wiki
 # Local development
 Currently, we only use an in-memory SQLite database for local development.
 The server can be started locally with `npm run start`, which starts the server in watch mode, this means on every file change the server gets restarted.
+
+Make sure you have installed typescript and ts-node locally: `npm i -g typescript ts-node`
