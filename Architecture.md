@@ -30,6 +30,9 @@ The actual data is stored in "Datenspeicher" as a collection of objects where ea
 The communication if handled by a HTTP wrapper which also provides an interface for managing the authentication.
 ![2_FAiL](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/2595f84a-23d1-42ca-9017-ead513c57d99)
 
+### Chart of Accounts
+The chart of accounts is mainly created and manipulated via the component "Kontenrahmen". This component will be used as a collection for manipulation methods for manipulating the data stored in the "Datenspeicher". Additionally, this component can also provide methods for retrieving a collection of information which will be requested by the UI. 
+
 ## UI
 The UI itself also has a controller, even though all data management is done in the FAIL. The controller consists of two components: The data accesses the fail and is started by the startup component, that initiates everything when the app is opened. The router components takes the data from the controller and corresponding page. Each page is also an own component, the are build with existing UI components from some form of library.
 
