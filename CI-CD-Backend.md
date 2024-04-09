@@ -1,3 +1,5 @@
+!!! Not used anymore. This page is not up to date anymore and is only available for future references.
+
 ## Continuous Integration
 For CI, there is a GitHub action which runs on every pull requests that is opened. It needs to run successfully before merging is even possible. It performs the following things:
 1. Clone the repo and checkout the needed branch
