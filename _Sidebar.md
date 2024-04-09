@@ -7,9 +7,6 @@
 👩‍💻 Technical documentation
 - 🏘️ [Architecture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Architecture)
 - 💾 [Backend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend)
-  - 🏠 [Local development](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend#local-development)
-  - 📚 [Tools for documentation](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Tools-for-documentation)
-  - 💿 [CI/CD](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/CI-CD-Backend) 
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
