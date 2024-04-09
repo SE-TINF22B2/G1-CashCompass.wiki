@@ -52,7 +52,7 @@ At the center of CAP lies a model-driven development approach, allowing develope
 CAP accelerates developer productivity through features such as auto-generated APIs, data validation, error handling, and support for asynchronous programming. It also has built-in support for versioning, testing, and continuous integration/continuous deployment (CI/CD).
 
 ### Nest.Js
-Initially, we wanted to use Nest.js as our backend technology due to its compelling features and architectural advantages. Nest.js stands out for its scalability and maintainability. The framework adopts a modular and scalable architecture inspired by Angular, enabling us to organize our code into reusable modules and components. This approach promotes long-term maintainability.
+Initially, we wanted to use Nest.js as our backend technology due to its compelling features. Nest.js stands out for its scalability and maintainability. The framework adopts a modular and scalable architecture inspired by Angular, enabling us to organize our code into reusable modules and components. This approach promotes long-term maintainability.
 
 Moreover, Nest.js is built with TypeScript, offering static typing that enhances developer productivity and code maintainability. With TypeScript, we gain better tooling support, improved error detection, and increased code readability, which are essential for large-scale projects. The framework's dependency injection system further contributes to code modularity and testability, enabling us to write clean, decoupled code that is easier to maintain and test.
 
