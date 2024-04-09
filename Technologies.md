@@ -44,7 +44,13 @@ At the center of CAP lies a model-driven development approach, allowing develope
 
 CAP accelerates developer productivity through features such as auto-generated APIs, data validation, error handling, and support for asynchronous programming. With built-in support for versioning, testing, and continuous integration/continuous deployment (CI/CD), CAP empowers developers to focus on building innovative solutions rather than dealing with mundane tasks.
 
+### Nest.JsInitially, we opted for Nest.js as our backend technology due to its compelling features and architectural advantages. Nest.js stands out for its scalability and maintainability, aligning perfectly with our project goals. The framework adopts a modular and scalable architecture inspired by Angular, enabling us to organize our code into reusable modules and components. This approach promotes long-term maintainability, crucial as our application grows in size and complexity.
 
-### Nest.Js
+Moreover, Nest.js is built with TypeScript, offering static typing that enhances developer productivity and code maintainability. With TypeScript, we gain better tooling support, improved error detection, and increased code readability, which are essential for large-scale projects. The framework's dependency injection system further contributes to code modularity and testability, enabling us to write clean, decoupled code that is easier to maintain and test.
 
+Another compelling reason for choosing Nest.js is its built-in support for both RESTful APIs and GraphQL. This flexibility allows us to select the most suitable API architecture based on our application's requirements, without the need for additional libraries or complex configurations. Additionally, Nest.js provides integrated middleware and interceptors, simplifying common tasks such as authentication, logging, and error handling. This reduces boilerplate code and promotes consistency across our codebase.
+
+Furthermore, the vibrant community and ecosystem surrounding Nest.js offer invaluable resources, documentation, and community support. Access to plugins, modules, and community-driven contributions accelerates our development process and helps us overcome challenges efficiently. The well-structured documentation provided by Nest.js makes it easy for developers to get started and navigate through different features and concepts, further enhancing our development experience.
+
+In summary, Nest.js emerged as the preferred backend technology for our project due to its combination of scalability, maintainability, TypeScript support, and vibrant ecosystem. These factors aligned well with our project requirements and development preferences, making Nest.js a compelling choice for our application's backend.
 ### Decision
