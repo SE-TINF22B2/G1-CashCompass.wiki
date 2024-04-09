@@ -18,6 +18,7 @@ The UI component is the smallest one in relation to components as all the logic 
 ![1_Top_Level](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/506d66d4-323e-435a-980e-69f865eb32c8)
 
 ## Server 
+The main tasks of our Server are storing the data that comes from the FAIL and serving data to the FAIL. As most of our application logic can be found in the FAIL, the server is structured rather simple as it does not need loads of application logic. The small amount of existing logic is structured in two components, one for the application logic and one for auth related things. The logic is consumed by the request handler, that takes and serves data to the logic component.
 ![2_Server](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/51f7c8e8-5903-48c8-a6f8-5e57e7f44aab)
 
 ## FAIL (Finance Accounting Information Logic)
