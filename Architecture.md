@@ -11,8 +11,8 @@ In this diagram, a more detailed description of the big three components can be 
 
 The server handles the request with a dedicated component. Authentication and authorization is done in a component, so for each request the request handler can check whether the request is allowed. After that check, the request handler can get all data from the logic component, that consumes the database and the SIP.
 
-NIKI: FAIL erwähnen, dass fast die komplette logic der gesamtem app (front und backend) hier stattfindet
-The FAIl contains the logic for our application. The logic describes everything that needs to be done with the user-data except storing and displaying the data. It's main responsibilities are storing data locally and keeping the data consistent between the server and the locale storage, creating a chart of accounts out of the stored data, offering the data for the UI, and handling authentication agains the server.
+
+The FAIL contains the logic for our application. The logic describes everything that needs to be done with the user-data except storing and displaying the data. It's main responsibilities are storing data locally and keeping the data consistent between the server and the locale storage, creating a chart of accounts out of the stored data, offering the data for the UI, and handling authentication agains the server.
 
 The UI component is the smallest one in relation to components as all the logic of the client can be found in the FAIL. The controller gets all data from the FAIL and handles asynchronous events. The GUI gets its data from the controller and takes care of showing it. 
 
