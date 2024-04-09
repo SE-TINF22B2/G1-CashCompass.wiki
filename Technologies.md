@@ -1,4 +1,11 @@
 # Technology Decisions
+- [Client](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#choice-of-technology-client)
+  - [Native or Cross-Platform](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#native-or-cross-plattform-app-development)
+  - [Which Framework?](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#which-cross-plattform-language-should-we-use)
+  - [Decision: Flutter](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#decision-flutter)
+- [Server](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#choice-of-technology-server)
+  - [Considered Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#considered-technologies)
+  - [Decision: CAP](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies#decision-cap)
 
 Our project, Cash Compass, consists of two main parts: the server and the mobile clients. The following section describes the technologies we have chosen for the development of the server and client side.
 
@@ -6,7 +13,7 @@ Our project, Cash Compass, consists of two main parts: the server and the mobile
 
 As shown in our architectures, we decided to handle most of the logic of the application on the client side. There are several technologies and frameworks available for developing mobile applications, each with its own strengths and considerations. The question now is how to develop the client?
 
-## Native or Cross-Plattform App Development 
+## Native or Cross-Platform App Development 
 
 There are two main ways to develop a mobile application. The first option is to develop the application natively for Android and iOS using the associated programming languages Kotlin and Swift. 
 The advantage is that this is the intended development way by the companies which created the operating system. The applications also have high performance, a native look and feel, and the developer has access to the latest native features of the operating system. 
@@ -42,7 +49,7 @@ CAP provides a unified development approach, enabling developers to design, buil
 
 At the center of CAP lies a model-driven development approach, allowing developers to define data models, business logic, and service definitions using a declarative syntax. This abstraction layer enables rapid prototyping, simplifies complex data structures, and fosters collaboration between developers and domain experts.
 
-CAP accelerates developer productivity through features such as auto-generated APIs, data validation, error handling, and support for asynchronous programming. With built-in support for versioning, testing, and continuous integration/continuous deployment (CI/CD), CAP empowers developers to focus on building innovative solutions rather than dealing with mundane tasks.
+CAP accelerates developer productivity through features such as auto-generated APIs, data validation, error handling, and support for asynchronous programming. It also has built-in support for versioning, testing, and continuous integration/continuous deployment (CI/CD).
 
 ### Nest.Js
 Initially, we wanted to use Nest.js as our backend technology due to its compelling features and architectural advantages. Nest.js stands out for its scalability and maintainability. The framework adopts a modular and scalable architecture inspired by Angular, enabling us to organize our code into reusable modules and components. This approach promotes long-term maintainability.
@@ -53,5 +60,5 @@ Nest.js provides integrated middleware and interceptors, simplifying common task
 
 Furthermore, the vibrant community and ecosystem surrounding Nest.js offer invaluable resources, documentation, and community support. Access to plugins, modules, and community-driven contributions accelerates our development process. The well-structured documentation provided by Nest.js makes it easy for developers to get started and navigate through different features and concepts, further enhancing our development experience.
 
-### Decision
+### Decision: CAP
 We started by implementing a mock service with Nest.js. We were impressed by the integrations for automating and simplifying the work. Also the huge community was a big plus, as for almost everything we wanted to do there was some kind of resource or tool already build. But the biggest downside was the amount of boilerplate code to write simple CRUD requests. During that time, we also spent a lot of time on designing our architecture. Due to the fact, that most of the logic is done on the client, our server mainly needed to just take the data and store it in the db, or take data out of the db and serve it to the user. We build a mock service in CAP, and the auto-generated APIs convinced us as almost no boilerplate code needed to be written. But besides this ease for standard requests, also the implementation of custom logic is possible in such a straightforward way, that we finally decided to use CAP instead of Nest.js.
