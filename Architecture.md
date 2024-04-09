@@ -23,7 +23,10 @@ The UI component is the smallest one in relation to components as all the logic 
 WIP
 
 ## FAIL (Finance Accounting Information Logic)
-NIKI
+The fail has can be split into two parts: First, a mechanism for managing and storing the data and second, the logic for creating a chart of accounts.
+### Managing Data
+The part which manages data can be seen in the component "Datenverwaltung" and its capabilities are split up into components.
+The actual data is stored in "Datenspeicher" as a collection of objects where each object represents an entry in the database. This data is comsumed through the component "Datenverwaltung". This component is the main interface for interacting with data like retrieving, creating, and deleting data. Each of this actions is supposed to be first applied to the "Datenspeicher" and after that in an async mechanism this changes will be propagated to the server and locale storage via the serialiser. The serialiser handles whether the data from the locale or remote storage should be used for a reading procedure and distributes the data to both the server and locale storage in a storing procedure.
 
 ![2_FAiL](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/2595f84a-23d1-42ca-9017-ead513c57d99)
 
