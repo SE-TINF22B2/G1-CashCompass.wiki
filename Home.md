@@ -1,3 +1,5 @@
+Please notice that only the pages accessible through the ToC are the ones up to date and relevant for the current status of our project.
+
 📖 About
 - 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/big-picture)
 
@@ -7,9 +9,6 @@
 👩‍💻 Technical documentation
 - 🏘️ [Architecture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Architecture)
 - 💾 [Backend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend)
-  - 🏠 [Local development](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Backend#local-development)
-  - 📚 [Tools for documentation](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Tools-for-documentation)
-  - 💿 [CI/CD](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/CI-CD-Backend) 
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
