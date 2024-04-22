@@ -8,17 +8,23 @@ The MockUps are mainly to assist understanding the functionality and not to give
 # Table of contents
 
 [1. Wallet management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#1-wallet-management)
+
+Here one can find all information regarding overviewing and creating Wallets as well as Categories.
 * [1.1 Overview all Wallets](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#11-overview-all-wallets)
 * [1.2 Overview all Categories](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#12-overview-all-categories)
 * [1.3 Create a new Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#13-create-a-new-wallet)
 * [1.4 Create a new Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#14-create-a-new-category)
 
 [2. Transaction tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#2-transaction-tracking)
+
+Here the user can oversee all his transactions and add normal and recurring ones.
 * [2.1 Overview all Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#21-overview-all-transactions)
 * [2.2 Add Transaction](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#22-add-transaction)
 * [2.3 Add recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#23-add-recurring-transactions)
 
 [3. Transaction analysis](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#3-transaction-analysis)
+
+Here one can find more detailed information regarding categories, wallets and transactions.
 * [3.1 Overview all Transactions of a Wallet](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#31-overview-all-transactions-of-a-wallet)
 * [3.2 Overview all Transactions of a Category](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#32-overview-all-transactions-of-a-category)
 * [3.3 Overview recurring Transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#33-overview-recurring-transactions)
@@ -27,16 +33,22 @@ The MockUps are mainly to assist understanding the functionality and not to give
 * [3.6 Edit and delete transactions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#36-edit-and-delete-transactions)
 
 [4. Investment Integration](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#4-investment-integration)
+
+Here the user can find all the important information for managing his stocks.
 * [4.1 Stock overview](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#41-stock-overview)
 * [4.2 Stock details](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#42-stock-details)
 * [4.3 Add stocks](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#43-add-stocks)
 
 [5. Friend management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#5-friend-management)
+
+Here one can understand how to interact with ones friends.
 * [5.1 View friends](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#51-view-friends)
 * [5.2 Add a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#52-add-a-friend)
 * [5.3 View all Transactions with a friend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#53-view-all-transactions-with-a-friend)
 
 [6. User management](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#6-user-management)
+
+Here the basic account actions are explained.
 * [6.1 Register](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#61-register)
 * [6.2 Login](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#62-login)
 * [6.3 Logout](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases#63-logout)
