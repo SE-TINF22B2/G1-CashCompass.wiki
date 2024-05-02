@@ -1,5 +1,6 @@
 Please notice that only the pages accessible through the ToC are the ones up to date and relevant for the current status of our project.
 
+
 📖 About
 - 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/big-picture)
 
