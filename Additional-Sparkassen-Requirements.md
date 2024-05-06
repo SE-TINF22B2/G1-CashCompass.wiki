@@ -17,12 +17,16 @@ Another feature that can be implemented is the automatic import of transaction d
 - close work together with the Sparkasse to get the different required things
 - API to get transactional data from the Sparkasse
 - API to transfer money from the Sparkassen Karte
-- 
 - data model changes to save account numbers
+- webhook that the Sparkasse can call after a new transaction
+- ... WIP
 
 
 ### Example flow
 #### Expense alone
+1. Alice goes shopping and buys groceries in a super market of her choice. She spends 23.16€ with her Sparkassen Card.
+2. Alice gets a notification that a new expense has been made and if she wants to add it to the application. This is done at the next start of the app. The amount Alice spent is entered automatically and Alice only needs to pick the category.
+3. A new expense is created in the background, that takes the money from the Sparkassen wallet and adds it to the selected category. Besides that, the kind of expense Alice made is saved with the chosen category, so the next time Alice shops at the super market of her choice, the category is preselected.
 
 #### Expense with other people
 1. Alice buys cinema tickets for her and Bob for 20€, so each ticket costs 10€. Alice and Bob are both registered users and Alice is a customer of the Sparkasse and has stored her Sparkassen Card within in our application.
@@ -30,4 +34,5 @@ Another feature that can be implemented is the automatic import of transaction d
 3. As Alice did not spend 20€, but only 10€ she creates a transaction in Bob's name. For that, an entry that Bob needs to pay 10€ to Alice is created for Bob, which he can display in the application.
 4. Bob sees the debt he has to pay to Alice and clicks on 'Pay with Sparkassen Card'. That triggers the payment in the background, and the transfer from Bob to Alice is made automatically. That creates the compensation transaction for Alice and for Bob and everybody is happy as all debts have been settled. Bob has to accepts the transaction recommendation and can edit the category if he wishes, so that the spent money is allocated to the correct category. The compensation transaction for Alice is created automatically, as she already entered the category in the beginning.
 
-
+## Technical considerations
+This is WIP. We will add these after we have clarified all of the above requirements correctly.
