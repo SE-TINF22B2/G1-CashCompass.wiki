@@ -22,7 +22,7 @@ The main tasks of our Server are storing the data that comes from the FAIL and s
 ![2_Server](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/51f7c8e8-5903-48c8-a6f8-5e57e7f44aab)
 
 ## FAIL (Finance Accounting Information Logic)
-The fail has can be split into two parts: First, a mechanism for managing and storing the data and second, the logic for creating a chart of accounts.
+The FAIL can be split into two parts: First, a mechanism for managing and storing the data and second, the logic for creating a chart of accounts.
 ### Managing Data
 The part which manages data can be seen in the component Data Processing and its capabilities are split up into components.
 The actual data is stored in Data Storage as a collection of objects where each object represents an entry in the database. This data is consumed through the component Data Processing. This component is the main interface for interacting with data like retrieving, creating, and deleting data. Each of this actions is supposed to be first applied to the Data Storage and after that in an async mechanism this changes will be propagated to the server and locale storage via the serialiser. The serialiser handles whether the data from the locale or remote storage should be used for a reading procedure and distributes the data to both the server and locale storage in a storing procedure.
@@ -37,6 +37,6 @@ The chart of accounts is mainly created and manipulated via the component "Konte
 The Stocks component split up from the rest because we want to separate this logic of managing the stock data from the actual accounts, because the stock component needs to provide the price data for the according stock.
 
 ## UI
-The UI itself also has a controller, even though all data management is done in the FAIL. The controller consists of two components: The data accesses the fail and is started by the startup component, that initiates everything when the app is opened. The router components takes the data from the controller and corresponding page. Each page is also an own component, the are build with existing UI components from some form of library.
+The UI itself also has a controller, even though all data management is done in the FAIL. The controller consists of two components: The data accesses the FAIL and is started by the startup component, that initiates everything when the app is opened. The router components takes the data from the controller and corresponding page. Each page is also an own component, the are build with existing UI components from some form of library.
 
 ![2_GUI](https://github.com/SE-TINF22B2/G1-CashCompass/assets/74311832/00e0aef3-d7da-4439-8ad5-6ae49f77a384)
