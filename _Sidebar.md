@@ -3,6 +3,7 @@
 
 🕒 Requirements and project management
 - 👩‍🎨 [Use cases](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases)
+- 💳 [Sparkassen Card Requirements](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Additional-Sparkassen-Requirements)
 
 👩‍💻 Technical documentation
 - 🏘️ [Architecture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Architecture)
