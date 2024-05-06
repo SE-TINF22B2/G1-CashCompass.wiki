@@ -1,4 +1,3 @@
-# Architecture
 On this page, all of our architecture designs can be found. This is done by starting with a broad overview of the application and then zooming into different components.
 
 ## Top Level
