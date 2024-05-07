@@ -1,4 +1,4 @@
-This page will provide an overview of actions the user can do when using the CashCompass. 
+This page will provide an overview of actions the user can do when using the Cash Compass. 
 The main parts can be seen in the Big Picture. While some basic functionalities are also displayed.
 
 The MockUps are mainly to assist understanding the functionality and not to give a 100% precise resemblance of what the app will look like when finished. The prototype can also be examined [directly in figma](https://www.figma.com/proto/Zw7P4RrE9fFs4sYjuUwNIx/CaCo?type=design&node-id=1-2&t=ZrTTEvcUT1Bt7iGY-1&scaling=scale-down&page-id=0%3A1&mode=design). However there are some bugs in the prototype.
