@@ -34,11 +34,14 @@ The class structure related to record can be generalised for every record from t
 A record-type (for example: account or the user) need a record class which has one DTO and a factory. The factory is used for creating the object from a DTO. These factories should use asynchronous functions for covering the case where more information need to be read from the server. A DTO gets a reference to the connector and a connector create the record via the factories.
 #### Creating a record locally
 ![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/a57bd6563ec4ce2d79456b7a22f271b193e09f36/wiki/createRecordLocally.drawio.png)
+
 If a new record gets created on the client, our priority is that a user cannot recognise a delay in the app. So we create a record via a factory, which creates a DTO (has no id at this point) and triggers a createOnServer function. This functions is async and updated the id attribute in the DTO. The id is the indicator, whether a DTO exists on the server.
 #### Modifying record
 ![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/3bb619c86f74d388777ca9a87df827704fa5ec74/wiki/changeAttribute.drawio.png)
+
 Manipulations happen primarily locally for the user. The data gets changed in the record and a method must be called for the specific modification through the API/connector. The server should return the modified value for comparisons if everything is right.
 #### Reading record from database
 ![](https://github.com/SE-TINF22B2/G1-CashCompass/blob/d23c5d0370626e7b9c57ecd7f3453755e317d16f/wiki/readRecordFromDb.png)
-This disgramm displays the procedure where any record is read from the database. At some point, the connector to the server is responsible for initiating the procedure when data is read (any amount). Then factories are called to construct the records. Record receive a reference to the  DTO because every manipulation on the server happens through the DTO (which also has a reference to the connector, e.g. the manipulation).
+
+This diagram displays the procedure where any record is read from the database. At some point, the connector to the server is responsible for initiating the procedure when data is read (any amount). Then factories are called to construct the records. Record receive a reference to the  DTO because every manipulation on the server happens through the DTO (which also has a reference to the connector, e.g. the manipulation).
 
