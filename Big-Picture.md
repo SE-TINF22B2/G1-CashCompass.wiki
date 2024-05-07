@@ -1,4 +1,4 @@
-# Project Overview: CashCompass
+# Project Overview: Cash Compass
 The Cash Compass is a financial mobile application designed to allow users to comprehensively manage all of their finances while protecting their privacy. The application is aimed at individuals looking for a user-friendly platform to track their expenses, income, fixed costs, and various financial accounts.
 
 ## Key Features
