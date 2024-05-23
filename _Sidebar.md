@@ -1,5 +1,6 @@
 📖 About
 - 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Big-picture)
+- 🏗️ [Project Structure](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Project-Structure)
 
 🕒 Requirements and project management
 - 👩‍🎨 [Use cases](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases)
