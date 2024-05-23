@@ -3,7 +3,7 @@ Please notice that only the pages accessible through the ToC are the ones up to 
 
 📖 About
 - 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/big-picture)
-- 🏗️ [Project Structure](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/big-picture)
+- 🏗️ [Project Structure](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Project-Structure)
 
 🕒 Requirements and project management
 - 👩‍🎨 [Use cases](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Use-cases)
