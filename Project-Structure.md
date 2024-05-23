@@ -1,6 +1,10 @@
 In our project we follow the Monorepo strategy which means that we put everything in the same repository. That's why our root level looks like this:
 
 ```
+├── .git
+├── .gitattributes
+├── .github
+├── .gitignore
 ├── MockUps
 ├── README.md
 ├── backend
