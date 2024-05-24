@@ -33,6 +33,16 @@ In our project we follow the Monorepo strategy which means that we put everythin
 ├── srv
 └── tsconfig.json
 ```
+
+| File/Directory              | Description                                                                 |
+|-----------------------------|-----------------------------------------------------------------------------|
+| `cc-requests`               | Requests for the http tool `Bruno` (generated) |
+| `db`                        | Database models (entity definitions) |
+| `lib`                       | Application specific business logic | 
+| `package.json`              | Server Configuration and dependencies |
+| `srv`                       | Service definitions with http handlers |
+| `tsconfig.json`             | TypeScript configuration |
+
 ## Client-side Structure
 
 ```
