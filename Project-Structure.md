@@ -4,22 +4,20 @@ In our project we follow the Monorepo strategy which means that we put everythin
 ├── .github
 ├── .gitattributes
 ├── .gitignore
-├── backend
-├── frontend
+├── server
+├── client
 ├── MockUps
 ├── wiki
-├── README.md
-└── sonar-project.properties
+└── README.md
 ```
 
 | File/Directory              | Description                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------|
 | `.github`                   | GitHub-specific configurations, including issue and discussion templates |
 | `MockUps`                   | Mockups of the application             |
-| `backend`                    | CAP project                                |
-| `frontend`                    | Flutter project                  |
+| `server`                    | CAP project                                |
+| `client`                    | Flutter project                  |
 | `wiki`                      | Diagrams and images referenced in the project wiki                |
-| `sonar-project.properties`  | Configuration file for SonarQube, used for static code analysis            |
 
 
 
