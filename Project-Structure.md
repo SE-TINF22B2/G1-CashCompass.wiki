@@ -43,7 +43,7 @@ In our project we follow the Monorepo strategy which means that we put everythin
 | `srv`               | Service definitions with HTTP handlers                  | ❌              |
 | `package-lock.json` | Specifies the exact versions of Node.js dependencies    | ✅              |
 | `package.json`      | Specifies the dependencies and server configurations    | ❌              |
-| `README.md`         | Provides an overview and documentation for the project. | ❌              |
+| `README.md`         | Provide onboarding steps for the project. | ❌              |
 | `tsconfig.json`     | Configuration file for TypeScript compiler options      | ❌              |
 
 ## Client-side Structure
