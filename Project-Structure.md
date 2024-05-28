@@ -64,6 +64,11 @@ In our project we follow the Monorepo strategy which means that we put everythin
 ├── build
 ├── ios
 ├── lib
+│   ├── controller
+│   ├── screens
+│   ├── widgets
+│   ├── main.dart
+│   └── style.dart
 ├── linux
 ├── macos
 ├── test
@@ -78,20 +83,25 @@ In our project we follow the Monorepo strategy which means that we put everythin
 
 | File/Directory               | Description                                                      | Auto-generated |
 | ---------------------------- | ---------------------------------------------------------------- | -------------- |
-| `android`                    | Android-specific code and configuration                          | ✅             |
-| `build`                      | Directory where build outputs are stored                         | ✅             |
-| `ios`                        | iOS-specific code and configuration                              | ✅             |
-| `lib`                        | main Dart code                                                   | ❌             |
-| `linux`                      | Linux-specific code and configuration                            | ✅             |
-| `macos`                      | macOS-specific code and configuration                            | ✅             |
-| `test`                       | Test files                                                       | ❌             |
-| `web`                        | Web-specific code and configuration                              | ✅             |
-| `windows`                    | Windows-specific code and configuration                          | ✅             |
-| `analysis_options.yaml`      | Configuration for Dart analysis options, such as linter rules    | ✅             |
-| `cashcompass.code-workspace` | Configuration file for Visual Studio Code workspace settings     | ❌             |
-| `pubspec.lock`               | Specifies the exact versions of dependencies used in the project | ✅             |
-| `pubspec.yaml`               | Specifies the dependencies and other configuration               | ❌             |
-| `README.md`                  | Provides an onboarding steps for the project                     | ❌             |
+| `android`                    | Android-specific code and configuration                          | ✅              |
+| `build`                      | Directory where build outputs are stored                         | ✅              |
+| `ios`                        | iOS-specific code and configuration                              | ✅              |
+| `lib`                        | main Dart code                                                   | ❌              |
+| `lib/controller`             | Contains controller classes to manage state and logic            | ❌              |
+| `lib/screens`                | Screen files representing different UI screens                   | ❌              |
+| `lib/widgets`                | Contains reusable UI components                                  | ❌              |
+| `lib/main.dart`              | Entry point for the application                                  | ❌              |
+| `lib/style.dart`             | Contains style definitions and theme configurations              | ❌              |
+| `linux`                      | Linux-specific code and configuration                            | ✅              |
+| `macos`                      | macOS-specific code and configuration                            | ✅              |
+| `test`                       | Test files                                                       | ❌              |
+| `web`                        | Web-specific code and configuration                              | ✅              |
+| `windows`                    | Windows-specific code and configuration                          | ✅              |
+| `analysis_options.yaml`      | Configuration for Dart analysis options, such as linter rules    | ✅              |
+| `cashcompass.code-workspace` | Configuration file for Visual Studio Code workspace settings     | ❌              |
+| `pubspec.lock`               | Specifies the exact versions of dependencies used in the project | ✅              |
+| `pubspec.yaml`               | Specifies the dependencies and other configuration               | ❌              |
+| `README.md`                  | Provides an onboarding steps for the project                     | ❌              |
 
 
 ### FAIL
