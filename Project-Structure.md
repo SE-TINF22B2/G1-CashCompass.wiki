@@ -55,7 +55,7 @@ In our project we follow the Monorepo strategy which means that we put everythin
 
 | File/Directory              | Description                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------|
-| `cashcompass`               | Flutter project that contains our application and imports cashcompass_hook  |
+| `cashcompass`               | Flutter project that contains our application and imports `cashcompass_hook`|
 | `cashcompass_hook`          | Reusable Dart package that contains the FAIL.                               |
 
 ### Front-End
@@ -97,13 +97,38 @@ In our project we follow the Monorepo strategy which means that we put everythin
 ### FAIL
 
 ```
-├── CHANGELOG.md
-├── LICENSE
-├── README.md
+├── lib
+│   ├── cashcompass_hook.dart
+│   └── src
+│       ├── accounts
+│       ├── connector
+│       ├── currency
+│       ├── data_storage
+│       ├── intervals
+│       └── transactions
+├── test
 ├── analysis_options.yaml
 ├── cashcompass_hook.code-workspace
-├── lib
-├── pubspec.lock
+├── CHANGELOG.md
+├── LICENSE
 ├── pubspec.yaml
-└── test
+└── README.md
 ```
+| File/Directory                    | Description                                                   | Auto-generated |
+| --------------------------------- | ------------------------------------------------------------- | -------------- |
+| `lib`                             | Contains the main Dart code and source files                  | ❌              |
+| `lib/cashcompass_hook.dart`       | Main entry file for the library                               | ❌              |
+| `lib/src`                         | Contains subdirectories for different modules of the library  | ❌              |
+| `lib/src/accounts`                | Code related to accounts management                           | ❌              |
+| `lib/src/connector`               | Code for connecting different parts of the application        | ❌              |
+| `lib/src/currency`                | Code related to currency management                           | ❌              |
+| `lib/src/data_storage`            | Code for data storage mechanisms                              | ❌              |
+| `lib/src/intervals`               | Code related to handling time intervals                       | ❌              |
+| `lib/src/transactions`            | Code related to transaction management                        | ❌              |
+| `test`                            | Contains test files                                           | ❌              |
+| `analysis_options.yaml`           | Configuration for Dart analysis options, such as linter rules | ❌              |
+| `cashcompass_hook.code-workspace` | Configuration file for Visual Studio Code workspace settings  | ❌              |
+| `CHANGELOG.md`                    | Provides a log of changes made in each version of the project | ❌              |
+| `LICENSE`                         | Contains the license information for the project              | ❌              |
+| `pubspec.yaml`                    | Specifies the dependencies and other configuration            | ❌              |
+| `README.md`                       | Provides an overview and documentation for the project        | ❌              |
