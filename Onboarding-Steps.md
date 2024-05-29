@@ -1,6 +1,6 @@
 # Onboarding steps
-[Client - Flutter Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#client---flutter-project)
-[Server - CAP Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#server---cap-project)
+- [Client - Flutter Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#client---flutter-project)
+- [Server - CAP Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#server---cap-project)
 
 ## Client - Flutter Project
 
