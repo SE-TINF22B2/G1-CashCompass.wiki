@@ -56,8 +56,9 @@ https://docs.flutter.dev/tools/vs-code
 ### Setup and Onboarding
 
 #### CAP
-If you haven't installed [CAP](https://cap.cloud.sap/docs/about/) yet, follow these steps:
+If you haven't installed [CAP](https://cap.cloud.sap/docs/about/) and the needed dependencies yet, follow these steps:
 - `npm i -g @sap/cds-dk`
+- `npm i -g typescript ts-node`
 
 #### IDE and prerequisites
 The recommended IDE is Visual Studio Code (or Neovim as your editor :)).
