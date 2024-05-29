@@ -1,10 +1,13 @@
+# Onboarding steps
+[Client - Flutter Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#client---flutter-project)
+[Server - CAP Project](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Onboarding-Steps#server---cap-project)
+
 ## Client - Flutter Project
 
 ### Quick Start
 - `git clone https://github.com/SE-TINF22B2/G1-CashCompass.git`
 - `cd client/cashcompass`
 - `flutter run`
-
 
 ### Setup and Onboarding
 
@@ -37,9 +40,33 @@ The recommended IDEs is Visual Studio Code or Android Studio for Flutter develop
 For optimal development, install the following extensions for Flutter language support:
 https://docs.flutter.dev/tools/vs-code
 
-
 ### Useful links
 - [Flutter Repository](https://github.com/flutter/flutter?tab=readme-ov-file)
 - [Flutter documentation](https://docs.flutter.dev/)
 - [Development wiki](https://github.com/flutter/flutter/wiki)
 
+
+## Server - CAP Project
+
+### Quick Start
+- `git clone https://github.com/SE-TINF22B2/G1-CashCompass.git`
+- `cd server`
+- `npm run start`
+
+### Setup and Onboarding
+
+#### CAP
+If you haven't installed [CAP](https://cap.cloud.sap/docs/about/) yet, follow these steps:
+- `npm i -g @sap/cds-dk`
+
+#### IDE and prerequisites
+The recommended IDE is Visual Studio Code (or Neovim as your editor :)).
+
+- Download VS Code: https://code.visualstudio.com/Download
+
+For optimal development, install the following extensions for Flutter language support:
+https://docs.flutter.dev/tools/vs-code
+
+### Useful links
+- [CAP GitHub Org](https://github.com/flutter/flutter?tab=readme-ov-file)
+- [CAP documentation](https://cap.cloud.sap/docs/about/)
