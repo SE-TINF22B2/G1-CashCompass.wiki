@@ -21,6 +21,8 @@ The builder class is responsible for creating new data-objects or deserializing 
 Serializer classes are quiet simple. They are the couterpart to the builder class by serializing objects to a Map, which can be used for writing it into a file or sth. These serializer classes are used by the `local storage` or the `remote storage` components.
 4. Updater
 The updater classes are empty for now and are not planned to be used in the near future, because we planned to offer interactions with a server or the storage which is beyond simply storing or saving objects.
+## Currency
+For now we've added a typedef which binds `double` to `currency`. If we could like to enhance the currency functionalities - or adding currency conversions - we would already have maked every attribute which is used as a amount of some currency.
 ## Connection to the Server
 ### REST classes
 All REST-server calls should use the **rest_client** class. This class wrapps basic REST functions, where for example custom exceptions can be added. The class **secured_rest_client** is supposed to handle authentication and should extend called functions with given tokens etc. 
