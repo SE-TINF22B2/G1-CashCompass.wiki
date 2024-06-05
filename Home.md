@@ -16,7 +16,9 @@ Please notice that only the pages accessible through the ToC are the ones up to 
 - 📲 [Frontend](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Frontend)
 - 🫙 [Data model](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Data-Model)
 - 🖨️ [Technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Technologies)
+- 🚊 [Usage of technologies](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Usage-of-technologies)
 
 📐 Guidelines
 - ⏰ [Time tracking](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Time-tracking)
 - 🏷️ [Naming conventions](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Naming-conventions)
+
