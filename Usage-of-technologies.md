@@ -22,3 +22,8 @@ Although we develop near to the intended way of CAP, there are some differences.
 So to get started, it can be useful to go through this tutorial part of the doc, except the part on how to serve UIs, as we do not use 
 
 ## Flutter
+This project follows the rules recommended by Flutter for designing apps. These rules, or guidelines, make the app look good, easy to use, and work smoothly. You can learn more about these guidelines by checking out the Flutter documentation at this link:
+[Flutter Documentation](https://flutter.dev/docs)
+These rules have played a key role in shaping and building the project to provide a great user experience, but they can be quiet flexible due to the many packages we could use from the flutter community.
+
+The fail does not follog any Flutter design guidelines because we only rely on the structure of a flutter package but we simply just use the language dart.
