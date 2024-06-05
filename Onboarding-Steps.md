@@ -69,5 +69,6 @@ For optimal development, install the following extensions for Flutter language s
 https://docs.flutter.dev/tools/vs-code
 
 ### Useful links
+- [Excellent introduction](https://cap.cloud.sap/docs/get-started/in-a-nutshell)
 - [CAP GitHub Org](https://github.com/flutter/flutter?tab=readme-ov-file)
 - [CAP documentation](https://cap.cloud.sap/docs/about/)
