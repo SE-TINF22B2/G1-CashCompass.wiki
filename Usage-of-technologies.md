@@ -1,0 +1,20 @@
+# Usage of technologies
+In this document, we will list how we implement the principles and "normal" ways given by the the technologies and frameworks in our project
+
+*Table of contents*
+
+
+## CAP
+The CAP framework features a mix of proven and broadly adopted open-source and SAP technologies, some of which we use in our project. On top of these open source projects, CAP adds mainly two big things:
+- Core data services (CDS), that we use to model our domain and services
+- Service SDKs, from which we use the JavaScript/TypeScript SDK, to implement and consume external and internal services.
+
+CAP mainly focuses on the Domain of the application. This fact influences the whole application. Our Domain model is at the center of the server and directly influences the other parts, in example the services, that directly adopts it and serves and receives the data as given in the model. More on CDS can be found [here](https://cap.cloud.sap/docs/cds/).
+
+In the following list, more things we directly adapt from CAP can be found. In general, it can be said, that we adhere to the principles and design of CAP for almost everything basic. 
+- [Querying & Views](https://cap.cloud.sap/docs/about/#querying)
+- [Services & Events](https://cap.cloud.sap/docs/about/#services)
+- [Grow as you go principle](https://cap.cloud.sap/docs/about/#grow-as-you-go)
+
+
+## Flutter
