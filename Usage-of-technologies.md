@@ -15,11 +15,13 @@ In the following list, more things we directly adapt from CAP can be found. In g
 - [Querying & Views](https://cap.cloud.sap/docs/about/#querying)
 - [Services & Events](https://cap.cloud.sap/docs/about/#services)
 - [Grow as you go principle](https://cap.cloud.sap/docs/about/#grow-as-you-go)
+- A lot more granular things that would push the limits of this list :)
 
 Although we develop near to the intended way of CAP, there are some differences.
+- CAP offers easy support to serve Fiori UIs, but as we develop our own mobile app, we do not use that
+- The specified database to use is the SAP HANA, but as this costs money, we will use a free PostgreSQL
 
-
-So to get started, it can be useful to go through this tutorial part of the doc, except the part on how to serve UIs, as we do not use 
+So to get started, it can be useful to go through [https://cap.cloud.sap/docs/get-started/in-a-nutshell](https://cap.cloud.sap/docs/get-started/in-a-nutshell) tutorial part of the doc, except the part on how to serve UIs, as we do not use the easy provided Fiori UIs.
 
 ## Flutter
 This project follows the rules recommended by Flutter for designing apps. These rules, or guidelines, make the app look good, easy to use, and work smoothly. You can learn more about these guidelines by checking out the Flutter documentation at this link:
