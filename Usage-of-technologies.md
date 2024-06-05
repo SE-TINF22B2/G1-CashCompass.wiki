@@ -1,4 +1,3 @@
-# Usage of technologies
 In this document, we will list how we implement the principles and "normal" ways given by the the technologies and frameworks in our project
 
 *Table of contents*
