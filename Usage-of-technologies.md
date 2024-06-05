@@ -26,4 +26,4 @@ This project follows the rules recommended by Flutter for designing apps. These 
 [Flutter Documentation](https://flutter.dev/docs)
 These rules have played a key role in shaping and building the project to provide a great user experience, but they can be quiet flexible due to the many packages we could use from the flutter community.
 
-The fail does not follog any Flutter design guidelines because we only rely on the structure of a flutter package but we simply just use the language dart.
+The FAIL does not follog any Flutter design guidelines because we only rely on the structure of a flutter package but we simply just use the language dart.
