@@ -2,7 +2,8 @@
 In this document, we will list how we implement the principles and "normal" ways given by the the technologies and frameworks in our project
 
 *Table of contents*
-
+- [CAP](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Usage-of-technologies#cap)
+- [Flutter](https://github.com/SE-TINF22B2/G1-CashCompass/wiki/Usage-of-technologies#flutter)
 
 ## CAP
 The CAP framework features a mix of proven and broadly adopted open-source and SAP technologies, some of which we use in our project. On top of these open source projects, CAP adds mainly two big things:
