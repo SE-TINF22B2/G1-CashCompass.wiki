@@ -16,5 +16,9 @@ In the following list, more things we directly adapt from CAP can be found. In g
 - [Services & Events](https://cap.cloud.sap/docs/about/#services)
 - [Grow as you go principle](https://cap.cloud.sap/docs/about/#grow-as-you-go)
 
+Although we develop near to the intended way of CAP, there are some differences.
+
+
+So to get started, it can be useful to go through this tutorial part of the doc, except the part on how to serve UIs, as we do not use 
 
 ## Flutter
